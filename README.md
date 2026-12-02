@@ -228,13 +228,13 @@ Please ensure your app fits the WinUI 3 category and provide a brief description
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Green%20Heart.png" alt="Green Heart" width="25" height="25"/> Best Implementation of WinUI
 
-* `WDM` [Files App](https://github.com/files-community/files) ⭐ 46,902 | 🐛 434 | 🌐 C# | 📅 2026-11-29 <sup>`FOSS`</sup>
-* `WDM` [Ambie](https://github.com/jenius-apps/ambie) ⭐ 2,244 | 🐛 45 | 🌐 C# | 📅 2026-11-16 <sup>`FOSS`</sup>
-* `WDM` [Wino Mail](https://github.com/bkaankose/Wino-Mail) ⭐ 1,686 | 🐛 33 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
+* `WDM` [Files App](https://github.com/files-community/files) ⭐ 46,933 | 🐛 438 | 🌐 C# | 📅 2026-12-01 <sup>`FOSS`</sup>
+* `WDM` [Ambie](https://github.com/jenius-apps/ambie) ⭐ 2,244 | 🐛 45 | 🌐 C# | 📅 2026-12-02 <sup>`FOSS`</sup>
+* `WDM` [Wino Mail](https://github.com/bkaankose/Wino-Mail) ⭐ 1,690 | 🐛 34 | 🌐 C# | 📅 2026-12-02 <sup>`FOSS`</sup>
 * `WDM` [FluentWeather](https://github.com/Gabboxl/FluentWeather) ⭐ 341 | 🐛 27 | 🌐 C# | 📅 2026-11-22 <sup>`FOSS`</sup>
 * `WDM` [Melora](https://github.com/IcySnex/Melora) ⭐ 66 | 🐛 1 | 🌐 C# | 📅 2026-08-25 <sup>`FOSS`</sup>
-* `WDM` [Fluent Emoji Gallery](https://github.com/michalleptuch/fluent-emoji-gallery) ⭐ 48 | 🐛 7 | 📅 2024-10-20
-* `WDM` [Odyssey](https://github.com/deadwood2/OdysseyWebBrowser) ⭐ 44 | 🐛 7 | 🌐 C++ | 📅 2026-11-17 <sup>`FOSS`</sup>
+* `WDM` [Fluent Emoji Gallery](https://github.com/michalleptuch/fluent-emoji-gallery) ⭐ 47 | 🐛 7 | 📅 2024-10-20
+* `WDM` [Odyssey](https://github.com/deadwood2/OdysseyWebBrowser) ⭐ 44 | 🐛 7 | 🌐 C++ | 📅 2026-12-01 <sup>`FOSS`</sup>
 * `WDM` [CalcX - Advanced graphical calculator](https://apps.microsoft.com/detail/9mx92vg2g7ns) `💰`
 * `WDM` [Radiograph](https://apps.microsoft.com/store/detail/radiograph/9NH1P86H06CG)
 * `WDM` [S Files Pro X - Shrestha File Explorer](https://apps.microsoft.com/detail/s-files-pro-x-shrestha-file-explorer/9NPNFFSV2HQM)
@@ -246,28 +246,28 @@ Please ensure your app fits the WinUI 3 category and provide a brief description
 
 Last 80 apps that were recently added to list!
 
-* `WDM` [BetterGI](https://github.com/babalae/better-genshin-impact) ⭐ 18,446 | 🐛 593 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
-* `WDM` [VideoCaptioner](https://github.com/WEIFENG2333/VideoCaptioner) ⭐ 16,669 | 🐛 221 | 🌐 Python | 📅 2026-09-12 <sup>`FOSS`</sup>
-* `WDM` `WDA` [CompactGUI](https://github.com/IridiumIO/CompactGUI) ⭐ 9,501 | 🐛 77 | 🌐 Visual Basic .NET | 📅 2026-10-24 <sup>`FOSS`</sup>
-* `WDM` [AppControl Manager](https://github.com/HotCakeX/Harden-Windows-Security) ⭐ 4,874 | 🐛 14 | 🌐 C# | 📅 2026-11-28 <sup>`FOSS`</sup>
-* `WDM` [ExHyperV](https://github.com/Justsenger/ExHyperV) ⭐ 4,854 | 🐛 26 | 🌐 C# | 📅 2026-11-27 <sup>`FOSS`</sup>
-* `WDM` [SCSKiller](https://github.com/BlueHeisenberg/SCSKiller) ⭐ 4,842 | 🐛 157 | 🌐 C# | 📅 2026-11-21 <sup>`FOSS`</sup>
-* `WDM` [LiveCaptions Translator](https://github.com/SakiRinn/LiveCaptions-Translator) ⭐ 4,150 | 🐛 27 | 🌐 C# | 📅 2026-08-17 <sup>`FOSS`</sup>
-* `WDM` [Context Menu Manager Plus](https://github.com/PLFJY/ContextMenuMgr) ⭐ 3,768 | 🐛 12 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
-* `WDM` [AsrTools](https://github.com/WEIFENG2333/AsrTools) ⭐ 3,519 | 🐛 23 | 🌐 Python | 📅 2025-11-25 <sup>`FOSS`</sup>
-* `WDM` [MyComputerManager](https://github.com/1357310795/MyComputerManager) ⭐ 3,118 | 🐛 9 | 🌐 C# | 📅 2022-12-18 <sup>`FOSS`</sup>
-* `WDM` [Universal x86 Tuning Utility](https://github.com/JamesCJ60/Universal-x86-Tuning-Utility) ⭐ 2,962 | 🐛 19 | 🌐 HLSL | 📅 2026-11-29 <sup>`FOSS`</sup>
-* `WDM` [Lenovo Legion Toolkit](https://github.com/LenovoLegionToolkit-Team/LenovoLegionToolkit) ⭐ 2,673 | 🐛 33 | 🌐 C# | 📅 2026-11-19 <sup>`FOSS`</sup>
-* `WDM` `WDA` [FufuLauncher](https://github.com/FufuLauncher/FufuLauncher) ⭐ 2,341 | 🐛 4 | 🌐 C# | 📅 2026-11-27 <sup>`FOSS`</sup>
-* `WDM` [iPhoneMirror](https://github.com/RayrenSX/iPhoneMirror) ⭐ 2,271 | 🐛 2 | 🌐 C# | 📅 2026-11-27 <sup>`FOSS`</sup>
-* `WDM` [Fluent M3U8](https://github.com/zhiyiYo/Fluent-M3U8) ⭐ 2,021 | 🐛 9 | 🌐 Python | 📅 2025-04-24 <sup>`FOSS`</sup>
-* `WDM` [APK Installer](https://github.com/Paving-Base/APK-Installer) ⭐ 1,729 | 🐛 21 | 🌐 C# | 📅 2026-11-29 <sup>`FOSS`</sup>
-* `WDM` [Blue Archive Auto Script](https://github.com/pur1fying/blue_archive_auto_script) ⭐ 1,546 | 🐛 114 | 🌐 Python | 📅 2026-11-28 <sup>`FOSS`</sup>
-* `WDM` `WDA` [RevitLookup](https://github.com/lookup-foundation/RevitLookup) ⭐ 1,487 | 🐛 11 | 🌐 C# | 📅 2026-10-11 <sup>`FOSS`</sup>
-* `WDM` [ThreeFingerDragOnWindows](https://github.com/ClementGre/ThreeFingerDragOnWindows) ⭐ 1,186 | 🐛 29 | 🌐 C# | 📅 2026-10-25 <sup>`FOSS`</sup>
-* `WDM` `WDA` [AF Media Bar](https://github.com/Fervent-Tempo/AF-Media-Bar) ⭐ 1,172 | 🐛 26 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
+* `WDM` [BetterGI](https://github.com/babalae/better-genshin-impact) ⭐ 18,465 | 🐛 590 | 🌐 C# | 📅 2026-12-01 <sup>`FOSS`</sup>
+* `WDM` [VideoCaptioner](https://github.com/WEIFENG2333/VideoCaptioner) ⭐ 16,681 | 🐛 221 | 🌐 Python | 📅 2026-09-12 <sup>`FOSS`</sup>
+* `WDM` `WDA` [CompactGUI](https://github.com/IridiumIO/CompactGUI) ⭐ 9,531 | 🐛 79 | 🌐 Visual Basic .NET | 📅 2026-10-24 <sup>`FOSS`</sup>
+* `WDM` [AppControl Manager](https://github.com/HotCakeX/Harden-Windows-Security) ⭐ 4,876 | 🐛 14 | 🌐 C# | 📅 2026-12-01 <sup>`FOSS`</sup>
+* `WDM` [SCSKiller](https://github.com/BlueHeisenberg/SCSKiller) ⭐ 4,863 | 🐛 157 | 🌐 C# | 📅 2026-11-21 <sup>`FOSS`</sup>
+* `WDM` [ExHyperV](https://github.com/Justsenger/ExHyperV) ⭐ 4,859 | 🐛 26 | 🌐 C# | 📅 2026-12-02 <sup>`FOSS`</sup>
+* `WDM` [LiveCaptions Translator](https://github.com/SakiRinn/LiveCaptions-Translator) ⭐ 4,160 | 🐛 27 | 🌐 C# | 📅 2026-08-17 <sup>`FOSS`</sup>
+* `WDM` [Context Menu Manager Plus](https://github.com/PLFJY/ContextMenuMgr) ⭐ 3,773 | 🐛 12 | 🌐 C# | 📅 2026-12-02 <sup>`FOSS`</sup>
+* `WDM` [AsrTools](https://github.com/WEIFENG2333/AsrTools) ⭐ 3,521 | 🐛 23 | 🌐 Python | 📅 2025-11-25 <sup>`FOSS`</sup>
+* `WDM` [MyComputerManager](https://github.com/1357310795/MyComputerManager) ⭐ 3,119 | 🐛 9 | 🌐 C# | 📅 2022-12-18 <sup>`FOSS`</sup>
+* `WDM` [Universal x86 Tuning Utility](https://github.com/JamesCJ60/Universal-x86-Tuning-Utility) ⭐ 2,966 | 🐛 19 | 🌐 HLSL | 📅 2026-11-29 <sup>`FOSS`</sup>
+* `WDM` [Lenovo Legion Toolkit](https://github.com/LenovoLegionToolkit-Team/LenovoLegionToolkit) ⭐ 2,682 | 🐛 35 | 🌐 C# | 📅 2026-11-19 <sup>`FOSS`</sup>
+* `WDM` `WDA` [FufuLauncher](https://github.com/FufuLauncher/FufuLauncher) ⭐ 2,345 | 🐛 7 | 🌐 C# | 📅 2026-11-27 <sup>`FOSS`</sup>
+* `WDM` [iPhoneMirror](https://github.com/RayrenSX/iPhoneMirror) ⭐ 2,287 | 🐛 5 | 🌐 C# | 📅 2026-12-01 <sup>`FOSS`</sup>
+* `WDM` [Fluent M3U8](https://github.com/zhiyiYo/Fluent-M3U8) ⭐ 2,023 | 🐛 9 | 🌐 Python | 📅 2025-04-24 <sup>`FOSS`</sup>
+* `WDM` [APK Installer](https://github.com/Paving-Base/APK-Installer) ⭐ 1,730 | 🐛 21 | 🌐 C# | 📅 2026-11-29 <sup>`FOSS`</sup>
+* `WDM` [Blue Archive Auto Script](https://github.com/pur1fying/blue_archive_auto_script) ⭐ 1,546 | 🐛 108 | 🌐 Python | 📅 2026-12-01 <sup>`FOSS`</sup>
+* `WDM` `WDA` [RevitLookup](https://github.com/lookup-foundation/RevitLookup) ⭐ 1,488 | 🐛 11 | 🌐 C# | 📅 2026-10-11 <sup>`FOSS`</sup>
+* `WDM` [ThreeFingerDragOnWindows](https://github.com/ClementGre/ThreeFingerDragOnWindows) ⭐ 1,187 | 🐛 30 | 🌐 C# | 📅 2026-10-25 <sup>`FOSS`</sup>
+* `WDM` `WDA` [AF Media Bar](https://github.com/Fervent-Tempo/AF-Media-Bar) ⭐ 1,177 | 🐛 26 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
 * `WDM` [AMWin-RichPresence](https://github.com/PKBeam/AMWin-RP) ⭐ 1,002 | 🐛 69 | 🌐 C# | 📅 2026-10-02 <sup>`FOSS`</sup>
-* `WDM` `WDA` [AppGroup](https://github.com/iandiv/AppGroup) ⭐ 806 | 🐛 20 | 🌐 C# | 📅 2026-11-27 <sup>`FOSS`</sup>
+* `WDM` `WDA` [AppGroup](https://github.com/iandiv/AppGroup) ⭐ 810 | 🐛 20 | 🌐 C# | 📅 2026-11-27 <sup>`FOSS`</sup>
 * `WDM` [Sakura Launcher GUI](https://github.com/PiDanShouRouZhouXD/Sakura_Launcher_GUI) ⭐ 683 | 🐛 24 | 🌐 Python | 📅 2025-12-02 <sup>`FOSS`</sup>
 * `WDM` [JASM](https://github.com/Jorixon/JASM) ⭐ 495 | 🐛 93 | 🌐 C# | 📅 2026-07-24 <sup>`FOSS`</sup>
 * `WDM` [MCSL 2](https://github.com/MCSLTeam/MCSL2) ⭐ 480 | 🐛 1 | 🌐 Python | 📅 2026-06-18 <sup>`FOSS`</sup>
@@ -275,25 +275,25 @@ Last 80 apps that were recently added to list!
 * `WDM` [AZMusicDownloader](https://github.com/AZ-Studio-2023/AZMusicDownloader) ⭐ 433 | 🐛 1 | 🌐 Python | 📅 2025-07-05 <sup>`FOSS`</sup>
 * `WDA` [Clippy](https://github.com/FireCubeStudios/Clippy) ⭐ 417 | 🐛 14 | 🌐 C# | 📅 2025-08-21 <sup>`FOSS`</sup>
 * `WDM` `WDA` [WaveTools](https://github.com/JamXi233/WaveTools) ⭐ 412 | 🐛 14 | 🌐 C# | 📅 2026-10-20 <sup>`FOSS`</sup>
-* `WDM` [Better Endfield](https://github.com/Dr-hydra/Better-Endfield) ⭐ 355 | 🐛 1 | 🌐 C++ | 📅 2026-11-29 <sup>`FOSS`</sup>
+* `WDM` [Better Endfield](https://github.com/Dr-hydra/Better-Endfield) ⭐ 361 | 🐛 1 | 🌐 C++ | 📅 2026-11-30 <sup>`FOSS`</sup>
 * `WDM` [MotionWallpaper](https://github.com/1114656/MotionWallpaper) ⭐ 330 | 🐛 1 | 🌐 C++ | 📅 2026-10-15 <sup>`FOSS`</sup>
 * `WDM` `WDA` [EverythingQuickSearch](https://github.com/PinchToDebug/EverythingQuickSearch) ⭐ 327 | 🐛 3 | 🌐 C# | 📅 2026-03-26 <sup>`FOSS`</sup>
 * `WDM` [DarkMode 2](https://github.com/Lunova-Studio/DarkMode2) ⭐ 320 | 🐛 18 | 🌐 C# | 📅 2025-12-22 <sup>`FOSS`</sup>
-* `WDM` [WSL Container Desktop](https://github.com/mhackermsft/wslcontainerdesktop) ⭐ 277 | 🐛 6 | 🌐 C# | 📅 2026-11-11 <sup>`FOSS`</sup>
+* `WDM` [WSL Container Desktop](https://github.com/mhackermsft/wslcontainerdesktop) ⭐ 277 | 🐛 5 | 🌐 C# | 📅 2026-12-01 <sup>`FOSS`</sup>
 * `WDM` [IT Admin Toolkit](https://github.com/nkasco/IT-Admin-Toolkit-WinUI) ⭐ 275 | 🐛 14 | 🌐 PowerShell | 📅 2026-02-14 <sup>`FOSS`</sup>
 * `WD` [Stack Solver](https://github.com/VladM7/Stack-Solver) ⭐ 262 | 🐛 2 | 🌐 C# | 📅 2026-07-08 <sup>`FOSS`</sup>
-* `WDM` [FormatMaster](https://github.com/Gu-0312/FormatMaster-EN) ⭐ 256 | 🐛 9 | 🌐 Python | 📅 2026-08-21 <sup>`FOSS`</sup>
-* `WDM` [XJTUToolBox](https://github.com/yan-xiaoo/XJTUToolBox) ⭐ 229 | 🐛 10 | 🌐 Python | 📅 2026-11-29 <sup>`FOSS`</sup>
-* `WDM` [Haiyu](https://github.com/HaiyuGame/Haiyu) ⭐ 188 | 🐛 2 | 🌐 C# | 📅 2026-11-27 <sup>`FOSS`</sup>
-* `WDM` `WDA` [Koncentro](https://github.com/kun-codes/Koncentro) ⭐ 188 | 🐛 17 | 🌐 Python | 📅 2026-11-28 <sup>`FOSS`</sup>
+* `WDM` [FormatMaster](https://github.com/Gu-0312/FormatMaster-EN) ⭐ 255 | 🐛 9 | 🌐 Python | 📅 2026-08-21 <sup>`FOSS`</sup>
+* `WDM` [XJTUToolBox](https://github.com/yan-xiaoo/XJTUToolBox) ⭐ 230 | 🐛 10 | 🌐 Python | 📅 2026-11-29 <sup>`FOSS`</sup>
+* `WDM` [Haiyu](https://github.com/HaiyuGame/Haiyu) ⭐ 188 | 🐛 3 | 🌐 C# | 📅 2026-12-02 <sup>`FOSS`</sup>
+* `WDM` `WDA` [Koncentro](https://github.com/kun-codes/Koncentro) ⭐ 188 | 🐛 17 | 🌐 Python | 📅 2026-11-30 <sup>`FOSS`</sup>
 * `WDM` [GoAwayEdge](https://github.com/valnoxy/GoAwayEdge) ⭐ 175 | 🐛 11 | 🌐 C# | 📅 2026-09-25 <sup>`FOSS`</sup>
 * `WDM` [ZenNotes](https://github.com/rohankishore/ZenNotes) ⭐ 146 | 🐛 0 | 🌐 Python | 📅 2026-08-01 <sup>`FOSS`</sup>
-* `WDM` [Saku Overclock](https://github.com/Erruar/Saku-Overclock) ⭐ 119 | 🐛 0 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
-* `WDM` [IwaraTool](https://github.com/Moeary/IwaraTool) ⭐ 118 | 🐛 7 | 🌐 Python | 📅 2026-11-27 <sup>`FOSS`</sup>
+* `WDM` [IwaraTool](https://github.com/Moeary/IwaraTool) ⭐ 120 | 🐛 8 | 🌐 Python | 📅 2026-12-02 <sup>`FOSS`</sup>
+* `WDM` [Saku Overclock](https://github.com/Erruar/Saku-Overclock) ⭐ 120 | 🐛 0 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
 * `WDM` [WSL Toolbox](https://github.com/FalconNL93/WslToolbox) ⭐ 115 | 🐛 9 | 🌐 C# | 📅 2026-03-16 <sup>`FOSS`</sup>
 * `WDM` [Services Manager](https://github.com/sky22333/services) ⭐ 93 | 🐛 0 | 🌐 C# | 📅 2026-07-12 <sup>`FOSS`</sup>
 * `WDM` `WDA` [ZenlessTools](https://github.com/JamXi233/ZenlessTools) ⭐ 78 | 🐛 8 | 🌐 C# | 📅 2024-08-01 <sup>`FOSS`</sup>
-* `WDM` [RoomRelay](https://github.com/guicn555/RoomRelay) ⭐ 73 | 🐛 9 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
+* `WDM` [RoomRelay](https://github.com/guicn555/RoomRelay) ⭐ 74 | 🐛 9 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
 * `WDM` [Audio Router](https://github.com/ShortDevelopment/Audio-Router) ⭐ 45 | 🐛 11 | 🌐 C# | 📅 2026-02-05 <sup>`FOSS`</sup>
 * `WDM` [UFCase](https://github.com/seven-mile/UFCase) ⭐ 33 | 🐛 4 | 🌐 C++ | 📅 2026-09-23 <sup>`FOSS`</sup>
 * `WDM` [Fairy Kekkai Workshop](https://github.com/Fairy-Oracle-Sanctuary/Fairy-Kekkai-Workshop) ⭐ 26 | 🐛 0 | 🌐 C++ | 📅 2026-10-28 <sup>`FOSS`</sup>
@@ -302,7 +302,7 @@ Last 80 apps that were recently added to list!
 * `WD` [JBLControl](https://github.com/ffrafat/JBLControl) ⭐ 17 | 🐛 15 | 🌐 C# | 📅 2026-10-28 <sup>`FOSS`</sup>
 * `WDM` [Fluent Icon Finder](https://github.com/TheJoeFin/Draw-Symbol-Finder) ⭐ 15 | 🐛 2 | 🌐 C# | 📅 2026-11-17 <sup>`FOSS`</sup>
 * `WDM` [Clipboard Next](https://github.com/jamesmontemagno/clipboard-next) ⭐ 10 | 🐛 1 | 🌐 C# | 📅 2026-11-18 <sup>`FOSS`</sup>
-* `WDM` [Fluent Scrobbler](https://github.com/snw-mint/fluent-scrobbler) ⭐ 10 | 🐛 0 | 🌐 C# | 📅 2026-11-18 <sup>`FOSS`</sup>
+* `WDM` [Fluent Scrobbler](https://github.com/snw-mint/fluent-scrobbler) ⚠️ Archived <sup>`FOSS`</sup>
 * `WD` [CompInfo](https://github.com/OceanCyanTech/CompInfo) ⭐ 7 | 🐛 0 | 🌐 C# | 📅 2022-06-02 <sup>`FOSS`</sup>
 * `WD` [Flux Reader](https://github.com/lomirus/flux-reader) ⭐ 7 | 🐛 0 | 🌐 C# | 📅 2026-11-28 <sup>`FOSS`</sup>
 * `WD` [EricGameLauncher](https://github.com/EricZhang233/EricGameLauncher) ⭐ 6 | 🐛 0 | 🌐 C# | 📅 2026-11-08 <sup>`FOSS`</sup>
@@ -331,9 +331,9 @@ Last 80 apps that were recently added to list!
 
 ## 🛍️ Application Store
 
-* `WDM` [UniGetUI](https://github.com/Devolutions/UniGetUI) ⭐ 27,355 | 🐛 274 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
-* `WDA` [FluentStore](https://github.com/yoshiask/FluentStore) ⭐ 570 | 🐛 31 | 🌐 C# | 📅 2026-10-11 <sup>`FOSS`</sup>
-* `WDM` [Raven](https://github.com/mjishnu/Raven) ⭐ 364 | 🐛 9 | 🌐 C# | 📅 2026-11-29 <sup>`FOSS`</sup>
+* `WDM` [UniGetUI](https://github.com/Devolutions/UniGetUI) ⭐ 27,387 | 🐛 271 | 🌐 C# | 📅 2026-12-01 <sup>`FOSS`</sup>
+* `WDA` [FluentStore](https://github.com/yoshiask/FluentStore) ⭐ 571 | 🐛 31 | 🌐 C# | 📅 2026-10-11 <sup>`FOSS`</sup>
+* `WDM` [Raven](https://github.com/mjishnu/Raven) ⭐ 365 | 🐛 9 | 🌐 C# | 📅 2026-12-01 <sup>`FOSS`</sup>
 * `WDM` [GetStoreApp](https://apps.microsoft.com/detail/9N6D71Z5X6MM) <sup>`FOSS`</sup>
 * `WDM` [Microsoft Store](https://apps.microsoft.com/home)
 
@@ -341,15 +341,15 @@ Last 80 apps that were recently added to list!
 
 ### Assistant
 
-* `WDM` [Llama App](https://github.com/ggml-org/Llama-Windows) ⭐ 557 | 🐛 26 | 🌐 C# | 📅 2026-11-27 <sup>`FOSS`</sup>
+* `WDM` [Llama App](https://github.com/ggml-org/Llama-Windows) ⭐ 570 | 🐛 28 | 🌐 C# | 📅 2026-12-01 <sup>`FOSS`</sup>
 * `WDA` [Clippy](https://github.com/FireCubeStudios/Clippy) ⭐ 417 | 🐛 14 | 🌐 C# | 📅 2025-08-21 <sup>`FOSS`</sup>
 * `WDM` [Rodel Agent](https://github.com/Richasy/Rodel.Agent) ⭐ 396 | 🐛 17 | 🌐 C# | 📅 2025-10-16 <sup>`FOSS`</sup>
 * `WDA` [GitHub Copilot Taskbar GUI](https://github.com/sirredbeard/ghcopilot-taskbar-gui) ⚠️ Archived <sup>`FOSS`</sup> `❎`
 * `WD` [GPT Labs](https://github.com/mnikonov/gpt-labs) ⭐ 46 | 🐛 14 | 🌐 C# | 📅 2025-01-12 <sup>`FOSS`</sup>
-* `WD` [Verdure Assistant](https://github.com/maker-community/Verdure.Assistant) ⭐ 42 | 🐛 0 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
+* `WD` [Verdure Assistant](https://github.com/maker-community/Verdure.Assistant) ⭐ 42 | 🐛 0 | 🌐 C# | 📅 2026-12-01 <sup>`FOSS`</sup>
 * `WDM` [KaiROS AI](https://github.com/avikeid2007/KaiROS-AI) ⭐ 28 | 🐛 24 | 🌐 C# | 📅 2026-11-14 <sup>`FOSS`</sup>
-* `WDM` [Axela](https://github.com/errortek/Axela) ⭐ 18 | 🐛 7 | 🌐 C# | 📅 2024-06-25 <sup>`FOSS`</sup>
-* `WD` [TxtAIEditor](https://github.com/kirinonakar/TxtAIEditor) ⭐ 17 | 🐛 0 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
+* `WDM` [Axela](https://github.com/errortek/Axela) ⭐ 17 | 🐛 7 | 🌐 C# | 📅 2024-06-25 <sup>`FOSS`</sup>
+* `WD` [TxtAIEditor](https://github.com/kirinonakar/TxtAIEditor) ⭐ 17 | 🐛 0 | 🌐 C# | 📅 2026-12-02 <sup>`FOSS`</sup>
 * `WDM` [Engage](https://github.com/iamhazel/Engage) ⭐ 12 | 🐛 6 | 🌐 C# | 📅 2023-04-07 `📆 Planned` <sup>`FOSS`</sup>
 * `WD` [Cocos](https://github.com/jiripolasek/cocos) ⭐ 10 | 🐛 0 | 🌐 C# | 📅 2026-02-10 <sup>`FOSS`</sup>
 * `WDM` [ChatGPT Desktop App](https://github.com/johngagefaulkner/ChatGPTDesktopApp) ⭐ 9 | 🐛 0 | 🌐 C# | 📅 2026-06-21 `📆` <sup>`FOSS`</sup>
@@ -371,7 +371,7 @@ Last 80 apps that were recently added to list!
 
 ### Tools
 
-* `WDM` [OpenClaw Windows Hub](https://github.com/openclaw/openclaw-windows-node) ⭐ 2,224 | 🐛 236 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
+* `WDM` [OpenClaw Windows Hub](https://github.com/openclaw/openclaw-windows-node) ⭐ 2,225 | 🐛 202 | 🌐 C# | 📅 2026-12-02 <sup>`FOSS`</sup>
 * `WDM` [Sakura Launcher GUI](https://github.com/PiDanShouRouZhouXD/Sakura_Launcher_GUI) ⭐ 683 | 🐛 24 | 🌐 Python | 📅 2025-12-02 <sup>`FOSS`</sup>
 * `WDM` [Rodel Downloader](https://github.com/Richasy/Rodel.Downloader) ⭐ 113 | 🐛 1 | 🌐 C# | 📅 2024-05-10 <sup>`FOSS`</sup>
 * `WDM` [NAI Utility Tool](https://github.com/Aeka0/NAI-Utility-Tool) ⭐ 78 | 🐛 4 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
@@ -391,7 +391,7 @@ Last 80 apps that were recently added to list!
 
 ### Usage Tracker
 
-* `WDA` [Ration](https://github.com/ozkancirak/Ration) ⭐ 111 | 🐛 3 | 🌐 C# | 📅 2026-11-25 <sup>`FOSS`</sup>
+* `WDA` [Ration](https://github.com/ozkancirak/Ration) ⭐ 112 | 🐛 3 | 🌐 C# | 📅 2026-11-25 <sup>`FOSS`</sup>
 * `WD` [CodexBarWin](https://github.com/nek0der/CodexBarWin) ⭐ 23 | 🐛 3 | 🌐 C# | 📅 2026-11-23 <sup>`FOSS`</sup>
 * `WDA` [AI Usage Monitor & Switcher](https://github.com/airtaxi/AI-Usage-Monitor-and-Switcher) ⭐ 10 | 🐛 0 | 🌐 C# | 📅 2026-11-01 <sup>`FOSS`</sup>
 * `WD` [Codex Beacon](https://github.com/hurmuri/codex-beacon) ⭐ 4 | 🐛 6 | 🌐 C# | 📅 2026-11-20 <sup>`FOSS`</sup>
@@ -419,9 +419,9 @@ Last 80 apps that were recently added to list!
 
 ## 🌐 Browser
 
-* `WDA` [Hurl](https://github.com/U-C-S/Hurl) ⭐ 479 | 🐛 31 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
+* `WDA` [Hurl](https://github.com/U-C-S/Hurl) ⭐ 480 | 🐛 31 | 🌐 C# | 📅 2026-12-01 <sup>`FOSS`</sup>
 * `WDM` [Firefox-WinUI](https://github.com/Lockframe/Firefox-WinUI) ⭐ 177 | 🐛 14 | 🌐 CSS | 📅 2026-11-26 `🎨` <sup>`FOSS`</sup>
-* `WDM` [Odyssey](https://github.com/deadwood2/OdysseyWebBrowser) ⭐ 44 | 🐛 7 | 🌐 C++ | 📅 2026-11-17 `📆` <sup>`FOSS`</sup>
+* `WDM` [Odyssey](https://github.com/deadwood2/OdysseyWebBrowser) ⭐ 44 | 🐛 7 | 🌐 C++ | 📅 2026-12-01 `📆` <sup>`FOSS`</sup>
 * `WDA` [WinUIEdge](https://github.com/wtcpython/WinUIEdge) ⚠️ Archived <sup>`FOSS`</sup> `❎`
 * `WDM` [Radon Browser](https://github.com/imscythra/radon-browser) ⭐ 34 | 🐛 1 | 🌐 C# | 📅 2025-11-09 <sup>`FOSS`</sup>
 * `WDA` [Linkscape](https://github.com/JohnDizzle/Linkscape) ⭐ 1 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-12 <sup>`FOSS`</sup>
@@ -435,9 +435,9 @@ Last 80 apps that were recently added to list!
 
 ## 📦 Catalogs
 
-* `WDM` [WinUI Gallery](https://github.com/microsoft/WinUI-Gallery) ⭐ 3,751 | 🐛 42 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
-* `WDM` [Windows Community Toolkit](https://github.com/CommunityToolkit/Windows) ⭐ 1,094 | 🐛 246 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
-* `WD` [Qt-Fluent-Widgets](https://github.com/Fairy-Oracle-Sanctuary/Qt-Fluent-Widgets) ⭐ 99 | 🐛 0 | 🌐 C++ | 📅 2026-11-22 <sup>`FOSS`</sup>
+* `WDM` [WinUI Gallery](https://github.com/microsoft/WinUI-Gallery) ⭐ 3,755 | 🐛 41 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
+* `WDM` [Windows Community Toolkit](https://github.com/CommunityToolkit/Windows) ⭐ 1,095 | 🐛 249 | 🌐 C# | 📅 2026-12-01 <sup>`FOSS`</sup>
+* `WD` [Qt-Fluent-Widgets](https://github.com/Fairy-Oracle-Sanctuary/Qt-Fluent-Widgets) ⭐ 98 | 🐛 0 | 🌐 C++ | 📅 2026-11-22 <sup>`FOSS`</sup>
 * `WDM` [Delphi WinUI 3](https://github.com/HemulGM/DelphiWinUI3) ⭐ 73 | 🐛 0 | 🌐 Pascal | 📅 2026-11-13 `📆 Planned` <sup>`FOSS`</sup>
 * `WDM` [Fluent Flet](https://github.com/Bbalduzz/fluentflet) ⭐ 44 | 🐛 3 | 🌐 Python | 📅 2024-12-17 `📆 Planned` <sup>`FOSS`</sup>
 * `WD` [XAML Brewer WinUI3 SkiaSharp Sample](https://github.com/XamlBrewer/XamlBrewer.WinUI3.SkiaSharp.Sample) ⭐ 10 | 🐛 0 | 🌐 C# | 📅 2023-10-12 <sup>`FOSS`</sup>
@@ -455,19 +455,19 @@ Last 80 apps that were recently added to list!
 
 ## 🧑‍💻 Developer Tools
 
-* `WD` [DevToys](https://github.com/DevToys-app/DevToys) ⭐ 32,333 | 🐛 340 | 🌐 C# | 📅 2026-09-29 <sup>`FOSS`</sup>
-* `WDM` [PyQt Fluent Widgets](https://github.com/zhiyiYo/PyQt-Fluent-Widgets) ⭐ 8,185 | 🐛 27 | 🌐 Python | 📅 2026-11-01 <sup>`FOSS`</sup>
-* `WDM` [ExHyperV](https://github.com/Justsenger/ExHyperV) ⭐ 4,854 | 🐛 26 | 🌐 C# | 📅 2026-11-27 <sup>`FOSS`</sup>
-* `WDM` [Rectify11](https://github.com/Rectify11/Installer) ⭐ 3,486 | 🐛 149 | 🌐 JavaScript | 📅 2026-01-05 <sup>`FOSS`</sup>
+* `WD` [DevToys](https://github.com/DevToys-app/DevToys) ⭐ 32,341 | 🐛 340 | 🌐 C# | 📅 2026-09-29 <sup>`FOSS`</sup>
+* `WDM` [PyQt Fluent Widgets](https://github.com/zhiyiYo/PyQt-Fluent-Widgets) ⭐ 8,188 | 🐛 27 | 🌐 Python | 📅 2026-11-01 <sup>`FOSS`</sup>
+* `WDM` [ExHyperV](https://github.com/Justsenger/ExHyperV) ⭐ 4,859 | 🐛 26 | 🌐 C# | 📅 2026-12-02 <sup>`FOSS`</sup>
+* `WDM` [Rectify11](https://github.com/Rectify11/Installer) ⭐ 3,487 | 🐛 149 | 🌐 JavaScript | 📅 2026-01-05 <sup>`FOSS`</sup>
 * `WDM` [Sun Valley ttk theme](https://github.com/rdbende/Sun-Valley-ttk-theme) ⭐ 2,584 | 🐛 38 | 🌐 Tcl | 📅 2025-06-08 <sup>`FOSS`</sup>
-* `WDM` `WDA` [RevitLookup](https://github.com/lookup-foundation/RevitLookup) ⭐ 1,487 | 🐛 11 | 🌐 C# | 📅 2026-10-11 <sup>`FOSS`</sup>
+* `WDM` `WDA` [RevitLookup](https://github.com/lookup-foundation/RevitLookup) ⭐ 1,488 | 🐛 11 | 🌐 C# | 📅 2026-10-11 <sup>`FOSS`</sup>
 * `WD` [FluentHub](https://github.com/0x5bfa/FluentHub) ⭐ 1,265 | 🐛 37 | 🌐 C# | 📅 2026-09-19 <sup>`FOSS`</sup>
 * `WD` [QTWin11](https://github.com/witalihirsch/QTWin11) ⭐ 373 | 🐛 3 | 🌐 Python | 📅 2022-08-24 <sup>`FOSS`</sup>
-* `WD` [DevWinUI](https://github.com/ghost1372/DevWinUI) ⭐ 347 | 🐛 1 | 🌐 C# | 📅 2026-11-29 <sup>`FOSS`</sup>
-* `WDM` [WSL Container Desktop](https://github.com/mhackermsft/wslcontainerdesktop) ⭐ 277 | 🐛 6 | 🌐 C# | 📅 2026-11-11 <sup>`FOSS`</sup>
+* `WD` [DevWinUI](https://github.com/ghost1372/DevWinUI) ⭐ 347 | 🐛 1 | 🌐 C# | 📅 2026-12-01 <sup>`FOSS`</sup>
+* `WDM` [WSL Container Desktop](https://github.com/mhackermsft/wslcontainerdesktop) ⭐ 277 | 🐛 5 | 🌐 C# | 📅 2026-12-01 <sup>`FOSS`</sup>
 * `WDM` [Loopback Manager](https://github.com/Richasy/LoopbackManager.Desktop) ⭐ 272 | 🐛 1 | 🌐 C# | 📅 2026-10-29 <sup>`FOSS`</sup>
 * `WD` [Fellmonger](https://github.com/fbarbat/fellmonger) ⭐ 199 | 🐛 0 | 🌐 Swift | 📅 2024-09-09 <sup>`FOSS`</sup>
-* `WD` [JitHub](https://github.com/JitHubApp/JitHubV2) ⭐ 153 | 🐛 8 | 🌐 C# | 📅 2026-11-27 <sup>`FOSS`</sup>
+* `WD` [JitHub](https://github.com/JitHubApp/JitHubV2) ⭐ 153 | 🐛 8 | 🌐 C# | 📅 2026-12-02 <sup>`FOSS`</sup>
 * `WD` [Azure Key Vault Explorer](https://github.com/cricketthomas/AzureKeyVaultExplorer) ⭐ 121 | 🐛 17 | 🌐 C# | 📅 2026-11-21 <sup>`FOSS`</sup>
 * `WDM` [WSL Toolbox](https://github.com/FalconNL93/WslToolbox) ⭐ 115 | 🐛 9 | 🌐 C# | 📅 2026-03-16 <sup>`FOSS`</sup>
 * `WDM` [Foundry OSD](https://github.com/foundry-osd/foundry) ⭐ 99 | 🐛 8 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
@@ -479,8 +479,8 @@ Last 80 apps that were recently added to list!
 * `WD` [ConTeXt IDE](https://github.com/WelterDevelopment/ConTeXt-IDE-WinUI) ⭐ 21 | 🐛 10 | 🌐 C# | 📅 2024-10-19 <sup>`FOSS`</sup>
 * `WDM` [GitHubToDo](https://github.com/dotMorten/GitHubToDo) ⭐ 21 | 🐛 0 | 🌐 C# | 📅 2026-11-11 <sup>`FOSS`</sup>
 * `WDA` [Lunox](https://github.com/Soferity/Lunox) ⭐ 20 | 🐛 0 | 🌐 C# | 📅 2024-10-12 <sup>`FOSS`</sup>
-* `WDM` [Hakonexa](https://github.com/runceel/wsl-containers-desktop) ⭐ 18 | 🐛 1 | 🌐 C# | 📅 2026-09-11 <sup>`FOSS`</sup>
-* `WD` [Sensitivity](https://github.com/Has-X/Sensitivity) ⭐ 17 | 🐛 0 | 🌐 Rust | 📅 2026-11-16 <sup>`FOSS`</sup>
+* `WDM` [Hakonexa](https://github.com/runceel/wsl-containers-desktop) ⭐ 18 | 🐛 1 | 🌐 C# | 📅 2026-12-01 <sup>`FOSS`</sup>
+* `WD` [Sensitivity](https://github.com/Has-X/Sensitivity) ⭐ 17 | 🐛 2 | 🌐 Rust | 📅 2026-12-01 <sup>`FOSS`</sup>
 * `WDM` [DbToys](https://github.com/NeilQ/DbToys) ⭐ 16 | 🐛 0 | 🌐 C# | 📅 2024-04-28 <sup>`FOSS`</sup>
 * `WDM` [Msixplainer](https://github.com/aclinick/msixplainer) ⭐ 16 | 🐛 4 | 🌐 C# | 📅 2026-08-01 <sup>`FOSS`</sup>
 * `WDM` [PaletteNet](https://github.com/tmk907/PaletteNet) ⭐ 16 | 🐛 0 | 🌐 C# | 📅 2024-01-05 <sup>`FOSS`</sup>
@@ -500,7 +500,7 @@ Last 80 apps that were recently added to list!
 * `WD` [KeyPocket](https://github.com/MidnightCrowing/KeyPocket) ⭐ 1 | 🐛 0 | 🌐 C# | 📅 2026-02-14 <sup>`FOSS`</sup>
 * `WDM` [RetroC IDE](https://github.com/avikeid2007/Retro-C-IDE) ⭐ 1 | 🐛 0 | 🌐 C | 📅 2026-04-11 <sup>`FOSS`</sup>
 * `WD` [Simple SQL Client](https://github.com/uponatime2019/SimpleSQLClient) ⭐ 1 | 🐛 0 | 🌐 C# | 📅 2026-09-26 <sup>`FOSS`</sup>
-* `WD` [WinQEMU](https://github.com/troposteff/WinQEMU) ⭐ 1 | 🐛 1 | 🌐 C# | 📅 2026-11-16 <sup>`FOSS`</sup>
+* `WD` [WinQEMU](https://github.com/troposteff/WinQEMU) ⭐ 1 | 🐛 1 | 🌐 C# | 📅 2026-12-02 <sup>`FOSS`</sup>
 * `WD` [CFTools for Windows](https://github.com/investblog/cftools-win) ⭐ 0 | 🐛 0 | 🌐 C# | 📅 2026-11-21 <sup>`FOSS`</sup>
 * `WD` [gclo - Git Clone Large Organizations](https://github.com/KofTwentyTwo/gclo) ⭐ 0 | 🐛 10 | 🌐 C# | 📅 2026-11-11 <sup>`FOSS`</sup>
 * `WDM` [GlyphFind](https://github.com/asyqew/GlyphFind) ⭐ 0 | 🐛 0 | 🌐 C# | 📅 2026-09-26 <sup>`FOSS`</sup>
@@ -543,8 +543,8 @@ Last 80 apps that were recently added to list!
 
 ### Full-Featured Download Manager
 
-* `WDM` [Ghost Downloader](https://github.com/XiaoYouChR/Ghost-Downloader-3) ⭐ 21,888 | 🐛 120 | 🌐 Python | 📅 2026-11-30 `📆` <sup>`FOSS`</sup> (Based on [PyQt-Fluent-Widgets](https://github.com/zhiyiYo/PyQt-Fluent-Widgets) ⭐ 8,185 | 🐛 27 | 🌐 Python | 📅 2026-11-01, not WinUI)
-* `WDM` [Fluent M3U8](https://github.com/zhiyiYo/Fluent-M3U8) ⭐ 2,021 | 🐛 9 | 🌐 Python | 📅 2025-04-24 <sup>`FOSS`</sup>
+* `WDM` [Ghost Downloader](https://github.com/XiaoYouChR/Ghost-Downloader-3) ⭐ 22,866 | 🐛 123 | 🌐 Python | 📅 2026-12-01 `📆` <sup>`FOSS`</sup> (Based on [PyQt-Fluent-Widgets](https://github.com/zhiyiYo/PyQt-Fluent-Widgets) ⭐ 8,188 | 🐛 27 | 🌐 Python | 📅 2026-11-01, not WinUI)
+* `WDM` [Fluent M3U8](https://github.com/zhiyiYo/Fluent-M3U8) ⭐ 2,023 | 🐛 9 | 🌐 Python | 📅 2025-04-24 <sup>`FOSS`</sup>
 * `WDM` [OnionMedia](https://github.com/onionware-github/OnionMedia) ⭐ 374 | 🐛 31 | 🌐 C# | 📅 2026-11-25 <sup>`FOSS`</sup>
 * `WDM` [Stretto Download Manager](https://github.com/Marek-Codex/Stretto-Download-Manager) ⭐ 0 | 🐛 0 | 🌐 C# | 📅 2026-10-31 <sup>`FOSS`</sup>
 * `WD` [Download Manager Kit](https://apps.microsoft.com/detail/9mx6kd8wgwgp)
@@ -582,8 +582,8 @@ Last 80 apps that were recently added to list!
 
 ### Other
 
-* `WDM` [Parabolic](https://github.com/NickvisionApps/Parabolic) ⭐ 7,851 | 🐛 134 | 🌐 C# | 📅 2026-11-29 <sup>`FOSS`</sup>
-* `WDM` [IwaraTool](https://github.com/Moeary/IwaraTool) ⭐ 118 | 🐛 7 | 🌐 Python | 📅 2026-11-27 <sup>`FOSS`</sup>
+* `WDM` [Parabolic](https://github.com/NickvisionApps/Parabolic) ⭐ 7,857 | 🐛 135 | 🌐 C# | 📅 2026-12-02 <sup>`FOSS`</sup>
+* `WDM` [IwaraTool](https://github.com/Moeary/IwaraTool) ⭐ 120 | 🐛 8 | 🌐 Python | 📅 2026-12-02 <sup>`FOSS`</sup>
 * `WDM` [Kemono Downloader GUI](https://github.com/ZIDOUZI/Kemono-Downloader-GUI) ⚠️ Archived <sup>`FOSS`</sup> `❎`
 * `WDM` [TvTime](https://github.com/WinUICommunity/TvTime) ⭐ 30 | 🐛 0 | 🌐 C# | 📅 2024-02-13 <sup>`FOSS`</sup>
 * `WD` [Beflow for Windows](https://github.com/Townley9288/Beflow-for-Windows) ⭐ 13 | 🐛 8 | 🌐 C# | 📅 2026-11-19 <sup>`FOSS`</sup>
@@ -594,7 +594,7 @@ Last 80 apps that were recently added to list!
 
 ## 🎓 Education
 
-* `WDM` [XJTUToolBox](https://github.com/yan-xiaoo/XJTUToolBox) ⭐ 229 | 🐛 10 | 🌐 Python | 📅 2026-11-29 <sup>`FOSS`</sup>
+* `WDM` [XJTUToolBox](https://github.com/yan-xiaoo/XJTUToolBox) ⭐ 230 | 🐛 10 | 🌐 Python | 📅 2026-11-29 <sup>`FOSS`</sup>
 * `WDA` [CC98 Desktop](https://github.com/Ansherly/CC98-Desktop) ⭐ 40 | 🐛 2 | 🌐 C# | 📅 2026-11-14 <sup>`FOSS`</sup>
 * `WD` [OfflineWinDict](https://github.com/uponatime2019/OfflineWinDict) ⭐ 3 | 🐛 0 | 🌐 C# | 📅 2026-09-26 <sup>`FOSS`</sup>
 * `WDM` [WTHIT](https://github.com/SaberCris24/WTHIT) ⭐ 1 | 🐛 0 | 🌐 C# | 📅 2026-11-22 <sup>`FOSS`</sup>
@@ -610,8 +610,8 @@ Last 80 apps that were recently added to list!
 
 ## 📧 Email
 
-* `WDM` [Wino Mail](https://github.com/bkaankose/Wino-Mail) ⭐ 1,686 | 🐛 33 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
-* `WDM` [Eppie Mail](https://github.com/Eppie-io/Eppie-App) ⭐ 424 | 🐛 72 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
+* `WDM` [Wino Mail](https://github.com/bkaankose/Wino-Mail) ⭐ 1,690 | 🐛 34 | 🌐 C# | 📅 2026-12-02 <sup>`FOSS`</sup>
+* `WDM` [Eppie Mail](https://github.com/Eppie-io/Eppie-App) ⭐ 424 | 🐛 74 | 🌐 C# | 📅 2026-12-01 <sup>`FOSS`</sup>
 * `WDM` [Malachi Mail](https://github.com/schotek/malachi) ⭐ 0 | 🐛 0 | 🌐 Go | 📅 2026-11-24 <sup>`FOSS`</sup>
 * `WDM` [Email Inboxes](https://apps.microsoft.com/detail/9mx57pfkf3gc)
 * `WDM` [Outlook for Windows](https://apps.microsoft.com/detail/9NRX63209R7B)
@@ -626,7 +626,7 @@ Last 80 apps that were recently added to list!
 
 ## 📁 File Manager
 
-* `WDM` [Files App](https://github.com/files-community/files) ⭐ 46,902 | 🐛 434 | 🌐 C# | 📅 2026-11-29 <sup>`FOSS`</sup>
+* `WDM` [Files App](https://github.com/files-community/files) ⭐ 46,933 | 🐛 438 | 🌐 C# | 📅 2026-12-01 <sup>`FOSS`</sup>
 * `WDM` [MyFTP](https://github.com/luandersonn/MyFTP) ⭐ 276 | 🐛 15 | 🌐 C# | 📅 2024-06-02 <sup>`FOSS`</sup>
 * `WDM` [SpanFinder](https://github.com/LumiBearStudio/SpanFinder) ⭐ 252 | 🐛 4 | 🌐 C# | 📅 2026-11-19 <sup>`FOSS`</sup>
 * `WDA` [Tray folder](https://github.com/Tray-Land/tray-folder) ⭐ 12 | 🐛 1 | 🌐 C# | 📅 2026-11-10 <sup>`FOSS`</sup>
@@ -642,7 +642,7 @@ Last 80 apps that were recently added to list!
 
 ## 💵 Finance
 
-* `WDM` [BitWallpaper](https://github.com/torum/BitWallpaper) ⭐ 7 | 🐛 0 | 🌐 C# | 📅 2026-11-20 <sup>`FOSS`</sup>
+* `WDM` [BitWallpaper](https://github.com/torum/BitWallpaper) ⭐ 7 | 🐛 0 | 🌐 C# | 📅 2026-12-01 <sup>`FOSS`</sup>
 * `WD` [earmark](https://github.com/williamckha/earmark) ⭐ 4 | 🐛 1 | 🌐 C# | 📅 2023-08-01 `📅 Planned` <sup>`FOSS`</sup>
 * `WD` [MyMoney](https://github.com/jm6271/MyMoney) ⚠️ Archived <sup>`FOSS`</sup> `❎`
 * `WD` [Simple Binance Crypto Charts](https://github.com/uponatime2019/SimpleBinanceCryptoCharts) ⭐ 1 | 🐛 0 | 🌐 C# | 📅 2026-09-25 <sup>`FOSS`</sup>
@@ -665,37 +665,37 @@ Last 80 apps that were recently added to list!
 
 ### Game Tools
 
-* `WDM` [BetterGI](https://github.com/babalae/better-genshin-impact) ⭐ 18,446 | 🐛 593 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
-* `WDM` [March7thAssistant](https://github.com/moesnow/March7thAssistant) ⭐ 13,101 | 🐛 122 | 🌐 Python | 📅 2026-11-30 <sup>`FOSS`</sup>
-* `WDM` [ok-wuthering-waves](https://github.com/ok-oldking/ok-wuthering-waves) ⭐ 8,744 | 🐛 159 | 🌐 Python | 📅 2026-11-28 <sup>`FOSS`</sup>
-* `WDM` [ZenlessZoneZero-OneDragon](https://github.com/OneDragon-Anything/ZenlessZoneZero-OneDragon) ⭐ 8,278 | 🐛 172 | 🌐 Python | 📅 2026-11-30 <sup>`FOSS`</sup>
-* `WDM` [SCSKiller](https://github.com/BlueHeisenberg/SCSKiller) ⭐ 4,842 | 🐛 157 | 🌐 C# | 📅 2026-11-21 <sup>`FOSS`</sup>
-* `WDA` [Starward](https://github.com/Scighost/Starward) ⭐ 4,611 | 🐛 207 | 🌐 C# | 📅 2026-11-26 <sup>`FOSS`</sup>
-* `WDM` [Bloxstrap](https://github.com/bloxstraplabs/bloxstrap) ⭐ 3,250 | 🐛 1,453 | 🌐 C# | 📅 2026-11-28 <sup>`FOSS`</sup>
-* `WDM` `WDA` [FufuLauncher](https://github.com/FufuLauncher/FufuLauncher) ⭐ 2,341 | 🐛 4 | 🌐 C# | 📅 2026-11-27 <sup>`FOSS`</sup>
-* `WDA` [Collapse](https://github.com/CollapseLauncher/Collapse) ⭐ 1,799 | 🐛 44 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
-* `WDM` [Handheld Companion](https://github.com/Valkirie/HandheldCompanion) ⭐ 1,759 | 🐛 354 | 🌐 C# | 📅 2026-11-07 <sup>`FOSS`</sup>
-* `WDM` [Blue Archive Auto Script](https://github.com/pur1fying/blue_archive_auto_script) ⭐ 1,546 | 🐛 114 | 🌐 Python | 📅 2026-11-28 <sup>`FOSS`</sup>
-* `WDM` [StarRailOneDragon](https://github.com/OneDragon-Anything/StarRailOneDragon) ⭐ 1,546 | 🐛 48 | 🌐 Python | 📅 2026-11-29 <sup>`FOSS`</sup>
-* `WDM` [ok-nte](https://github.com/BnanZ0/ok-nte) ⭐ 1,408 | 🐛 2 | 🌐 Python | 📅 2026-11-30 <sup>`FOSS`</sup>
-* `WDM` [Snap Hutao Remastered](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered) ⭐ 948 | 🐛 27 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
+* `WDM` [BetterGI](https://github.com/babalae/better-genshin-impact) ⭐ 18,465 | 🐛 590 | 🌐 C# | 📅 2026-12-01 <sup>`FOSS`</sup>
+* `WDM` [March7thAssistant](https://github.com/moesnow/March7thAssistant) ⭐ 13,124 | 🐛 119 | 🌐 Python | 📅 2026-12-02 <sup>`FOSS`</sup>
+* `WDM` [ok-wuthering-waves](https://github.com/ok-oldking/ok-wuthering-waves) ⭐ 8,750 | 🐛 158 | 🌐 Python | 📅 2026-12-01 <sup>`FOSS`</sup>
+* `WDM` [ZenlessZoneZero-OneDragon](https://github.com/OneDragon-Anything/ZenlessZoneZero-OneDragon) ⭐ 8,330 | 🐛 166 | 🌐 Python | 📅 2026-12-02 <sup>`FOSS`</sup>
+* `WDM` [SCSKiller](https://github.com/BlueHeisenberg/SCSKiller) ⭐ 4,863 | 🐛 157 | 🌐 C# | 📅 2026-11-21 <sup>`FOSS`</sup>
+* `WDA` [Starward](https://github.com/Scighost/Starward) ⭐ 4,613 | 🐛 213 | 🌐 C# | 📅 2026-12-01 <sup>`FOSS`</sup>
+* `WDM` [Bloxstrap](https://github.com/bloxstraplabs/bloxstrap) ⭐ 3,252 | 🐛 1,453 | 🌐 C# | 📅 2026-11-28 <sup>`FOSS`</sup>
+* `WDM` `WDA` [FufuLauncher](https://github.com/FufuLauncher/FufuLauncher) ⭐ 2,345 | 🐛 7 | 🌐 C# | 📅 2026-11-27 <sup>`FOSS`</sup>
+* `WDA` [Collapse](https://github.com/CollapseLauncher/Collapse) ⭐ 1,800 | 🐛 46 | 🌐 C# | 📅 2026-12-01 <sup>`FOSS`</sup>
+* `WDM` [Handheld Companion](https://github.com/Valkirie/HandheldCompanion) ⭐ 1,761 | 🐛 354 | 🌐 C# | 📅 2026-11-07 <sup>`FOSS`</sup>
+* `WDM` [StarRailOneDragon](https://github.com/OneDragon-Anything/StarRailOneDragon) ⭐ 1,548 | 🐛 48 | 🌐 Python | 📅 2026-11-29 <sup>`FOSS`</sup>
+* `WDM` [Blue Archive Auto Script](https://github.com/pur1fying/blue_archive_auto_script) ⭐ 1,546 | 🐛 108 | 🌐 Python | 📅 2026-12-01 <sup>`FOSS`</sup>
+* `WDM` [ok-nte](https://github.com/BnanZ0/ok-nte) ⭐ 1,412 | 🐛 2 | 🌐 Python | 📅 2026-12-02 <sup>`FOSS`</sup>
+* `WDM` [Snap Hutao Remastered](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered) ⭐ 947 | 🐛 27 | 🌐 C# | 📅 2026-12-01 <sup>`FOSS`</sup>
 * `WDM` [ok-duet-night-abyss](https://github.com/BnanZ0/ok-duet-night-abyss) ⭐ 657 | 🐛 1 | 🌐 Python | 📅 2026-11-24 <sup>`FOSS`</sup>
 * `WDM` [JASM](https://github.com/Jorixon/JASM) ⭐ 495 | 🐛 93 | 🌐 C# | 📅 2026-07-24 <sup>`FOSS`</sup>
 * `WDM` [MCSL 2](https://github.com/MCSLTeam/MCSL2) ⭐ 480 | 🐛 1 | 🌐 Python | 📅 2026-06-18 <sup>`FOSS`</sup>
 * `WDA` [Natsurainko.FluentLauncher](https://github.com/Xcube-Studio/Natsurainko.FluentLauncher) ⚠️ Archived <sup>`FOSS`</sup> `❎`
 * `WDM` `WDA` [WaveTools](https://github.com/JamXi233/WaveTools) ⭐ 412 | 🐛 14 | 🌐 C# | 📅 2026-10-20 <sup>`FOSS`</sup>
-* `WDM` [Better Endfield](https://github.com/Dr-hydra/Better-Endfield) ⭐ 355 | 🐛 1 | 🌐 C++ | 📅 2026-11-29 <sup>`FOSS`</sup>
+* `WDM` [Better Endfield](https://github.com/Dr-hydra/Better-Endfield) ⭐ 361 | 🐛 1 | 🌐 C++ | 📅 2026-11-30 <sup>`FOSS`</sup>
 * `WD` [OmniConsole](https://github.com/8bit2qubit/OmniConsole) ⭐ 313 | 🐛 1 | 🌐 C# | 📅 2026-09-13 <sup>`FOSS`</sup>
 * `WD` [OVR Lighthouse Manager](https://github.com/kurotu/OVR-Lighthouse-Manager) ⭐ 201 | 🐛 9 | 🌐 C# | 📅 2026-09-20 <sup>`FOSS`</sup>
-* `WDM` [Haiyu](https://github.com/HaiyuGame/Haiyu) ⭐ 188 | 🐛 2 | 🌐 C# | 📅 2026-11-27 <sup>`FOSS`</sup>
+* `WDM` [Haiyu](https://github.com/HaiyuGame/Haiyu) ⭐ 188 | 🐛 3 | 🌐 C# | 📅 2026-12-02 <sup>`FOSS`</sup>
 * `WDM` [Polymerium](https://github.com/d3ara1n/Polymerium) ⭐ 130 | 🐛 0 | 🌐 C# | 📅 2026-11-22 <sup>`FOSS`</sup>
 * `WDM` [New Eden Roaming Guide](https://github.com/qedsd/TheGuideToTheNewEden) ⭐ 94 | 🐛 10 | 🌐 C# | 📅 2026-11-27 <sup>`FOSS`</sup>
-* `WDA` [Vanilla-RTX-App](https://github.com/Vanilla-RTX/Vanilla-RTX-App) ⭐ 86 | 🐛 1 | 🌐 C# | 📅 2026-11-27 <sup>`FOSS`</sup>
+* `WDA` [Vanilla-RTX-App](https://github.com/Vanilla-RTX/Vanilla-RTX-App) ⭐ 87 | 🐛 1 | 🌐 C# | 📅 2026-11-27 <sup>`FOSS`</sup>
 * `WDM` `WDA` [ZenlessTools](https://github.com/JamXi233/ZenlessTools) ⭐ 78 | 🐛 8 | 🌐 C# | 📅 2024-08-01 <sup>`FOSS`</sup>
 * `WDM` [Dotahold](https://github.com/sh0ckj0ckey/Dotahold) ⭐ 43 | 🐛 0 | 🌐 C# | 📅 2026-04-11 <sup>`FOSS`</sup>
 * `WDM` [Citrine](https://github.com/CitrineLauncher/Citrine) ⭐ 41 | 🐛 3 | 🌐 C++ | 📅 2026-11-25 <sup>`FOSS`</sup>
 * `WD` [ky3-Launcher](https://github.com/ky3-studio/ky3-Launcher) ⭐ 40 | 🐛 5 | 🌐 C# | 📅 2026-11-26 <sup>`FOSS`</sup>
-* `WD` [Moonward](https://github.com/TurmoilZoom/Moonward) ⭐ 29 | 🐛 8 | 🌐 C# | 📅 2026-11-28 <sup>`FOSS`</sup>
+* `WD` [Moonward](https://github.com/TurmoilZoom/Moonward) ⭐ 31 | 🐛 10 | 🌐 C# | 📅 2026-12-02 <sup>`FOSS`</sup>
 * `WD` [SCSHub](https://github.com/AmirMahdaviAM/SCSHub) ⭐ 26 | 🐛 0 | 🌐 Python | 📅 2024-08-30 <sup>`FOSS`</sup>
 * `WDM` [DialogueForest](https://github.com/Difegue/DialogueForest) ⭐ 23 | 🐛 0 | 🌐 C# | 📅 2026-07-28 <sup>`FOSS`</sup>
 * `WDM` [PortableAppsManager](https://github.com/Jurij15/PortableAppsManager) ⭐ 22 | 🐛 0 | 🌐 C# | 📅 2024-04-03 <sup>`FOSS`</sup>
@@ -720,7 +720,7 @@ Last 80 apps that were recently added to list!
 
 ## 🙎‍♂️ Lifestyle
 
-* `WDM` [Ambie](https://github.com/jenius-apps/ambie) ⭐ 2,244 | 🐛 45 | 🌐 C# | 📅 2026-11-16 <sup>`FOSS`</sup>
+* `WDM` [Ambie](https://github.com/jenius-apps/ambie) ⭐ 2,244 | 🐛 45 | 🌐 C# | 📅 2026-12-02 <sup>`FOSS`</sup>
 * `WDM` [Siraj](https://github.com/TheVeryStarlk/Siraj) ⭐ 7 | 🐛 0 | 🌐 C# | 📅 2026-10-26 <sup>`FOSS`</sup>
 * `WD` [openHAB](https://github.com/reyhard/openhab-win-app) ⭐ 1 | 🐛 0 | 🌐 C# | 📅 2026-10-31 <sup>`FOSS`</sup>
 * `WD` [Tray sport](https://github.com/Tray-Land/tray-sport) ⭐ 0 | 🐛 0 | 🌐 C# | 📅 2026-11-17 <sup>`FOSS`</sup>
@@ -769,8 +769,8 @@ Last 80 apps that were recently added to list!
 
 #### Players
 
-* `WDM` [Untamed Music Player](https://github.com/LanZhan-Harmony/WindowsMusicPlayer-TheUntamedMusicPlayer) ⭐ 316 | 🐛 22 | 🌐 C# | 📅 2026-11-24 <sup>`FOSS`</sup>
-* `WDM` [Traydio](https://github.com/TheJoeFin/Traydio) ⭐ 254 | 🐛 22 | 🌐 C# | 📅 2026-11-27 <sup>`FOSS`</sup>
+* `WDM` [Untamed Music Player](https://github.com/LanZhan-Harmony/WindowsMusicPlayer-TheUntamedMusicPlayer) ⭐ 319 | 🐛 22 | 🌐 C# | 📅 2026-11-24 <sup>`FOSS`</sup>
+* `WDM` [Traydio](https://github.com/TheJoeFin/Traydio) ⭐ 255 | 🐛 22 | 🌐 C# | 📅 2026-11-27 <sup>`FOSS`</sup>
 * `WDM` [Stylophone](https://github.com/Difegue/Stylophone) ⭐ 160 | 🐛 15 | 🌐 C# | 📅 2026-11-28 <sup>`FOSS`</sup>
 * `WDM` [Strix Music](https://github.com/Arlodotexe/strix-music) ⭐ 150 | 🐛 41 | 🌐 C# | 📅 2026-05-19 <sup>`FOSS`</sup>
 * `WD` [MPDCtrl](https://github.com/torum/MPDCtrl) ⭐ 72 | 🐛 6 | 🌐 C# | 📅 2026-11-20 <sup>`FOSS`</sup>
@@ -779,13 +779,13 @@ Last 80 apps that were recently added to list!
 * `WDM` [OpenDeezer](https://github.com/Cycl0o0/OpenDeezer) ⭐ 21 | 🐛 16 | 🌐 Go | 📅 2026-09-10 <sup>`FOSS`</sup>
 * `WDA` [Disenchant Music Player](https://github.com/DenryDu/Disenchant-Music-Player) ⭐ 20 | 🐛 0 | 📅 2023-04-16 `📆 Planned` <sup>`FOSS`</sup>
 * `WDA` [Music-M](https://github.com/Kitsunex-glitch/Music-M) ⭐ 19 | 🐛 0 | 🌐 C# | 📅 2026-11-28 <sup>`FOSS`</sup>
+* `WD` [Koda](https://github.com/Ivorisnoob/koda-windows) ⭐ 16 | 🐛 1 | 🌐 C# | 📅 2026-11-15 <sup>`FOSS`</sup>
 * `WDM` [Musium](https://github.com/paste1ess/Musium) ⚠️ Archived <sup>`FOSS`</sup> `❎`
 * `WDM` [Cicadas](https://github.com/SimonShiki/cicadas) ⭐ 15 | 🐛 0 | 🌐 TypeScript | 📅 2025-01-06 <sup>`FOSS`</sup>
-* `WD` [Koda](https://github.com/Ivorisnoob/koda-windows) ⭐ 14 | 🐛 0 | 🌐 C# | 📅 2026-11-15 <sup>`FOSS`</sup>
-* `WD` `WDM` `WDA` [Tunetastic](https://github.com/AMit-KP/Tunetastic) ⭐ 12 | 🐛 24 | 🌐 HTML | 📅 2026-11-24 <sup>`FOSS`</sup>
-* `WDM` [WinYandex](https://github.com/pixiemays/WinYandex) ⭐ 12 | 🐛 0 | 🌐 C# | 📅 2026-11-24 <sup>`FOSS`</sup>
+* `WD` `WDM` `WDA` [Tunetastic](https://github.com/AMit-KP/Tunetastic) ⭐ 12 | 🐛 24 | 🌐 HTML | 📅 2026-12-01 <sup>`FOSS`</sup>
 * `WD` [BarPlay](https://github.com/airtaxi/BarPlay) ⭐ 11 | 🐛 0 | 🌐 C# | 📅 2026-09-24 <sup>`FOSS`</sup>
-* `WDM` [Fluent Scrobbler](https://github.com/snw-mint/fluent-scrobbler) ⭐ 10 | 🐛 0 | 🌐 C# | 📅 2026-11-18 <sup>`FOSS`</sup>
+* `WDM` [WinYandex](https://github.com/pixiemays/WinYandex) ⭐ 11 | 🐛 0 | 🌐 C# | 📅 2026-11-24 <sup>`FOSS`</sup>
+* `WDM` [Fluent Scrobbler](https://github.com/snw-mint/fluent-scrobbler) ⚠️ Archived <sup>`FOSS`</sup>
 * `WDM` [Sound Reaver](https://github.com/sungaila/SoundReaver) ⭐ 4 | 🐛 0 | 🌐 C# | 📅 2026-09-03 <sup>`FOSS`</sup>
 * `WDM` [haikusMediaPlayer](https://github.com/nebula-neru/haikusMediaPlayer) ⭐ 3 | 🐛 0 | 🌐 C# | 📅 2024-03-19 <sup>`FOSS`</sup>
 * `WDM` [Rhythm](https://github.com/FallenDeity/Rhythm) ⭐ 3 | 🐛 0 | 🌐 C# | 📅 2024-04-25 <sup>`FOSS`</sup>
@@ -809,7 +809,7 @@ Last 80 apps that were recently added to list!
 
 #### Spotify Client
 
-* `WDM` [WaveeMusic](https://github.com/christosk92/WaveeMusic) ⭐ 92 | 🐛 7 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
+* `WDM` [WaveeMusic](https://github.com/christosk92/WaveeMusic) ⭐ 92 | 🐛 6 | 🌐 C# | 📅 2026-12-01 <sup>`FOSS`</sup>
 
 #### YT Music Client
 
@@ -817,15 +817,15 @@ Last 80 apps that were recently added to list!
 
 #### Tools
 
-* `WDM` `WDA` [AF Media Bar](https://github.com/Fervent-Tempo/AF-Media-Bar) ⭐ 1,172 | 🐛 26 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
+* `WDM` `WDA` [AF Media Bar](https://github.com/Fervent-Tempo/AF-Media-Bar) ⭐ 1,177 | 🐛 26 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
 * `WDM` [AMWin-RichPresence](https://github.com/PKBeam/AMWin-RP) ⭐ 1,002 | 🐛 69 | 🌐 C# | 📅 2026-10-02 <sup>`FOSS`</sup>
 * `WDM` [AZMusicDownloader](https://github.com/AZ-Studio-2023/AZMusicDownloader) ⭐ 433 | 🐛 1 | 🌐 Python | 📅 2025-07-05 <sup>`FOSS`</sup>
 * `WDM` [Tagger](https://github.com/NickvisionApps/Tagger) ⭐ 320 | 🐛 28 | 🌐 C# | 📅 2024-08-07 <sup>`FOSS`</sup>
-* `WDM` [RoomRelay](https://github.com/guicn555/RoomRelay) ⭐ 73 | 🐛 9 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
+* `WDM` [RoomRelay](https://github.com/guicn555/RoomRelay) ⭐ 74 | 🐛 9 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
 * `WDM` [Audio Router](https://github.com/ShortDevelopment/Audio-Router) ⭐ 45 | 🐛 11 | 🌐 C# | 📅 2026-02-05 <sup>`FOSS`</sup>
 * `WDM` [Yugen.DJ](https://github.com/yugen-apps/yugen-dj) ⭐ 24 | 🐛 0 | 🌐 C# | 📅 2026-06-09 <sup>`FOSS`</sup>
 * `WD` [JBLControl](https://github.com/ffrafat/JBLControl) ⭐ 17 | 🐛 15 | 🌐 C# | 📅 2026-10-28 <sup>`FOSS`</sup>
-* `WDA` [Lyricod](https://github.com/Indarkdust/Lyricod-App) ⭐ 13 | 🐛 0 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
+* `WDA` [Lyricod](https://github.com/Indarkdust/Lyricod-App) ⭐ 15 | 🐛 0 | 🌐 C# | 📅 2026-12-02 <sup>`FOSS`</sup>
 * `WDM` [VoxRack](https://github.com/vpainer/voxrack) ⭐ 5 | 🐛 0 | 🌐 C# | 📅 2026-10-16 <sup>`FOSS`</sup>
 * `WD` [EqSoundPlayer](https://github.com/uponatime2019/EqSoundPlayer) ⭐ 1 | 🐛 0 | 🌐 C# | 📅 2026-09-25 <sup>`FOSS`</sup>
 * `WD` [PodcastChapterEditor](https://github.com/snivets/PodcastChapterEditor) ⭐ 1 | 🐛 0 | 🌐 C# | 📅 2023-05-06 <sup>`FOSS`</sup>
@@ -843,7 +843,7 @@ Last 80 apps that were recently added to list!
 
 #### PDF Viewer
 
-* `WDM` [Rune](https://github.com/DanialJaved/rune) ⭐ 27 | 🐛 7 | 🌐 C# | 📅 2026-08-21 <sup>`FOSS`</sup>
+* `WDM` [Rune](https://github.com/DanialJaved/rune) ⭐ 27 | 🐛 8 | 🌐 C# | 📅 2026-08-21 <sup>`FOSS`</sup>
 * `WD` [Glance PDF](https://github.com/jonas1ara/Glance) ⭐ 7 | 🐛 0 | 🌐 C# | 📅 2026-09-10 <sup>`FOSS`</sup>
 * `WDM` [LiteView](https://github.com/Devode/LiteView-Windows) ⭐ 1 | 🐛 0 | 🌐 C# | 📅 2026-11-22 <sup>`FOSS`</sup>
 * `WDM` [Fluetro PDF](https://apps.microsoft.com/detail/9nsr7b2lt6ln)
@@ -853,7 +853,7 @@ Last 80 apps that were recently added to list!
 #### PDF Tools
 
 * `WD` [Ayaan PDF](https://github.com/aungkokomm/AyaanPDF) ⭐ 3 | 🐛 0 | 🌐 C# | 📅 2026-10-18 <sup>`FOSS`</sup>
-* `WD` [MegaPDF](https://github.com/SlyWombat/MegaPDF) ⭐ 0 | 🐛 58 | 🌐 C# | 📅 2026-11-28 <sup>`FOSS`</sup>
+* `WD` [MegaPDF](https://github.com/SlyWombat/MegaPDF) ⭐ 0 | 🐛 57 | 🌐 C# | 📅 2026-11-28 <sup>`FOSS`</sup>
 * `WDM` [Easy PDF](https://apps.microsoft.com/detail/9p02klsbznmn)
 * `WDM` [PageToPDF - Webpage to PDF](https://apps.microsoft.com/detail/9nc15tmpz901) `💰`
 * `WDM` [PDF Creator from Images](https://apps.microsoft.com/detail/9nxrg1l5rmp6)
@@ -875,8 +875,8 @@ Last 80 apps that were recently added to list!
 
 #### Players
 
-* `WDM` [Screenbox](https://github.com/huynhsontung/Screenbox/) ⭐ 4,771 | 🐛 196 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
-* `WDM` [Rise Media Player](https://github.com/theimpactfulcompany/Rise-Media-Player) ⭐ 1,217 | 🐛 36 | 🌐 C# | 📅 2026-11-25 <sup>`FOSS`</sup>
+* `WDM` [Screenbox](https://github.com/huynhsontung/Screenbox/) ⭐ 4,778 | 🐛 194 | 🌐 C# | 📅 2026-12-02 <sup>`FOSS`</sup>
+* `WDM` [Rise Media Player](https://github.com/theimpactfulcompany/Rise-Media-Player) ⭐ 1,216 | 🐛 35 | 🌐 C# | 📅 2026-12-01 <sup>`FOSS`</sup>
 * `WD` [Danmaku Player](https://github.com/Poker-sang/DanmakuPlayer) ⭐ 41 | 🐛 0 | 🌐 C# | 📅 2026-05-19 <sup>`FOSS`</sup>
 * `WDM` [Awesome Media Player WinUI3](https://github.com/bluday/awesome-media-player) ⭐ 35 | 🐛 0 | 🌐 C# | 📅 2026-10-04 `📆` <sup>`FOSS`</sup>
 * `WD` [AIMediaWorker](https://github.com/kirinonakar/AIMediaWorker) ⭐ 3 | 🐛 0 | 🌐 C# | 📅 2026-11-16 <sup>`FOSS`</sup>
@@ -890,9 +890,9 @@ Last 80 apps that were recently added to list!
 
 #### Streaming
 
-* `WDM` [HyPlayer](https://github.com/HyPlayer/HyPlayer) ⭐ 1,453 | 🐛 69 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
+* `WDM` [HyPlayer](https://github.com/HyPlayer/HyPlayer) ⭐ 1,453 | 🐛 69 | 🌐 C# | 📅 2026-12-01 <sup>`FOSS`</sup>
 * `WDA` [FluentFin](https://github.com/insomniachi/FluentFin) ⭐ 116 | 🐛 15 | 🌐 C# | 📅 2026-11-07 <sup>`FOSS`</sup>
-* `WDM` [Kinema](https://github.com/kinema-app/kinema) ⭐ 13 | 🐛 0 | 📅 2026-11-30
+* `WDM` [Kinema](https://github.com/kinema-app/kinema) ⭐ 13 | 🐛 0 | 📅 2026-12-01
 * `WDM` [Apple TV](https://apps.microsoft.com/detail/9nm4t8b9jqz1)
 * `WDM` [MovTv](https://apps.microsoft.com/detail/9ns64tczr3w9)
 * `WD` [SmoothTube](https://apps.microsoft.com/detail/9p5gngw9n606)
@@ -900,7 +900,7 @@ Last 80 apps that were recently added to list!
 #### Tracking
 
 * `WDM` [Bili.Copilot](https://github.com/Richasy/Bili.Copilot) ⭐ 5,218 | 🐛 272 | 🌐 GLSL | 📅 2026-11-29 <sup>`FOSS`</sup>
-* `WDM` [BiliLite](https://github.com/ywmoyue/biliuwp-lite) ⭐ 1,112 | 🐛 96 | 🌐 C# | 📅 2026-11-29 <sup>`FOSS`</sup>
+* `WDM` [BiliLite](https://github.com/ywmoyue/biliuwp-lite) ⭐ 1,112 | 🐛 95 | 🌐 C# | 📅 2026-12-01 <sup>`FOSS`</sup>
 * `WDM` [Totoro](https://github.com/insomniachi/Totoro) ⭐ 285 | 🐛 3 | 🌐 C# | 📅 2026-11-25 <sup>`FOSS`</sup>
 * `WDM` [AniMoe](https://github.com/CosmicPredator/AniMoe) ⭐ 2 | 🐛 0 | 🌐 Rust | 📅 2026-06-02 <sup>`FOSS`</sup>
 * `WDM` [Movier](https://apps.microsoft.com/detail/9ncf5gmw8q1q)
@@ -930,9 +930,9 @@ Last 80 apps that were recently added to list!
 
 ## 💠 Multimedia & Design
 
-* `WDM` [Character Map UWP](https://github.com/character-map-uwp/Character-Map-UWP) ⭐ 806 | 🐛 3 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
+* `WDM` [Character Map UWP](https://github.com/character-map-uwp/Character-Map-UWP) ⭐ 806 | 🐛 4 | 🌐 C# | 📅 2026-12-01 <sup>`FOSS`</sup>
 * `WD` [Unpaint](https://github.com/axodox/unpaint) ⭐ 286 | 🐛 17 | 🌐 C++ | 📅 2024-04-14 <sup>`FOSS`</sup>
-* `WDM` [Fluent Emoji Gallery](https://github.com/michalleptuch/fluent-emoji-gallery) ⭐ 48 | 🐛 7 | 📅 2024-10-20
+* `WDM` [Fluent Emoji Gallery](https://github.com/michalleptuch/fluent-emoji-gallery) ⭐ 47 | 🐛 7 | 📅 2024-10-20
 * `WDM` [Summer](https://github.com/sh0ckj0ckey/Summer) ⭐ 9 | 🐛 0 | 🌐 C# | 📅 2026-06-08 <sup>`FOSS`</sup>
 * `WDM` [Fluent Noise Generator](https://github.com/bluday/fluent-noise-generator) ⭐ 7 | 🐛 0 | 🌐 C# | 📅 2026-10-28 <sup>`FOSS`</sup>
 * `WD` [Painto](https://github.com/BradleyBao/Painto) ⭐ 7 | 🐛 0 | 🌐 C# | 📅 2026-11-12 <sup>`FOSS`</sup>
@@ -965,14 +965,14 @@ Last 80 apps that were recently added to list!
 
 ### Notes
 
-* `WDM` [Typedown](https://github.com/byxiaozhi/Typedown) ⭐ 1,125 | 🐛 82 | 🌐 JavaScript | 📅 2025-09-05 <sup>`FOSS`</sup>
-* `WDM` [UltraPad](https://github.com/lixkote/ultrapad) ⭐ 390 | 🐛 7 | 🌐 C# | 📅 2026-11-26 <sup>`FOSS`</sup>
+* `WDM` [Typedown](https://github.com/byxiaozhi/Typedown) ⭐ 1,126 | 🐛 82 | 🌐 JavaScript | 📅 2025-09-05 <sup>`FOSS`</sup>
+* `WDM` [UltraPad](https://github.com/lixkote/ultrapad) ⭐ 390 | 🐛 9 | 🌐 C# | 📅 2026-11-26 <sup>`FOSS`</sup>
 * `WDM` [ZenNotes](https://github.com/rohankishore/ZenNotes) ⭐ 146 | 🐛 0 | 🌐 Python | 📅 2026-08-01 <sup>`FOSS`</sup>
 * `WDM` [Storylines](https://github.com/morning4coffe-dev/storylines) ⭐ 94 | 🐛 7 | 🌐 C# | 📅 2026-08-22 <sup>`FOSS`</sup>
 * `WDM` [Fastedit](https://github.com/FrozenAssassine/Fastedit) ⭐ 87 | 🐛 3 | 🌐 C# | 📅 2026-11-07 <sup>`FOSS`</sup>
 * `WDM` [TowPad](https://github.com/itsWindows11/TowPad) ⭐ 39 | 🐛 3 | 🌐 C# | 📅 2023-04-04 <sup>`FOSS`</sup>
 * `WD` [SkyNotepad](https://github.com/fjord79/SkyNotepad) ⭐ 37 | 🐛 3 | 🌐 C# | 📅 2026-11-27 <sup>`FOSS`</sup>
-* `WDM` `WDA` [MyNotes](https://github.com/Erencrypt/MyNotes) ⭐ 31 | 🐛 1 | 🌐 C# | 📅 2026-11-25 <sup>`FOSS`</sup>
+* `WDM` `WDA` [MyNotes](https://github.com/Erencrypt/MyNotes) ⭐ 31 | 🐛 1 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
 * `WD` [READU.md](https://github.com/breezy89757/READU.md) ⭐ 21 | 🐛 0 | 🌐 C# | 📅 2026-10-04 <sup>`FOSS`</sup>
 * `WDM` [Ferrpad](https://github.com/shfrlabs/ferrpad) ⚠️ Archived <sup>`FOSS`</sup> `❎`
 * `WD` `WDM` `WDA` [MyNotebook](https://github.com/aungkokomm/MyNotebook) ⭐ 14 | 🐛 0 | 🌐 C# | 📅 2026-10-17 <sup>`FOSS`</sup>
@@ -982,7 +982,7 @@ Last 80 apps that were recently added to list!
 * `WDM` [QNote](https://github.com/Mr-Second/QNote) ⭐ 7 | 🐛 0 | 🌐 C# | 📅 2026-10-24 <sup>`FOSS`</sup>
 * `WD` [InkMD-Editor](https://github.com/tribeti/InkMD-Editor) ⭐ 6 | 🐛 4 | 🌐 C# | 📅 2026-11-18 <sup>`FOSS`</sup>
 * `WD` [Inklet](https://github.com/JAD-Apps/Inklet) ⭐ 3 | 🐛 0 | 🌐 C# | 📅 2026-10-11 <sup>`FOSS`</sup>
-* `WD` [Marqora](https://github.com/paultechguy/Marqora) ⭐ 3 | 🐛 1 | 🌐 C# | 📅 2026-11-18 <sup>`FOSS`</sup>
+* `WD` [Marqora](https://github.com/paultechguy/Marqora) ⭐ 3 | 🐛 1 | 🌐 C# | 📅 2026-12-02 <sup>`FOSS`</sup>
 * `WD` [Ideas](https://github.com/living-ming/WinUI3-Ideas) ⭐ 2 | 🐛 0 | 🌐 C# | 📅 2025-08-29 <sup>`FOSS`</sup>
 * `WD` [Markdown Viewer](https://github.com/sannlynnhtun-coding/markdown-viewer-app) ⭐ 2 | 🐛 0 | 🌐 C# | 📅 2026-11-03 <sup>`FOSS`</sup>
 * `WD` [SmrtPad](https://github.com/JAD-Apps/SmrtPad) ⭐ 2 | 🐛 0 | 🌐 C# | 📅 2026-09-09 <sup>`FOSS`</sup>
@@ -1015,7 +1015,7 @@ Last 80 apps that were recently added to list!
 * `WDM` [Hatch: Always-On To-Do](https://github.com/fbtwitter/hatch) ⭐ 8 | 🐛 0 | 🌐 C# | 📅 2026-11-09 <sup>`FOSS`</sup>
 * `WDM` [DayDayUp](https://github.com/Fangjin98/daydayup) ⭐ 6 | 🐛 0 | 🌐 C# | 📅 2023-07-18 `📆` <sup>`FOSS`</sup>
 * `WDM` [FluentTasks](https://github.com/javierferrersb/FluentTasks) ⭐ 5 | 🐛 0 | 🌐 C# | 📅 2026-03-11 <sup>`FOSS`</sup>
-* `WD` [Openza Tasks](https://github.com/openza/tasks) ⭐ 4 | 🐛 7 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
+* `WD` [Openza Tasks](https://github.com/openza/tasks) ⭐ 4 | 🐛 6 | 🌐 C# | 📅 2026-12-02 <sup>`FOSS`</sup>
 * `WDA` [ToDoManager](https://github.com/navi705/ToDoManager-WinUI3) ⭐ 4 | 🐛 0 | 🌐 C# | 📅 2023-03-22 `📆` <sup>`FOSS`</sup>
 * `WDM` [WinUI3-TaskList](https://github.com/tamil1809/WinUI3-TaskList) ⭐ 4 | 🐛 0 | 📅 2022-08-31 <sup>`FOSS`</sup>
 * `WD` [To-Do List](https://github.com/fanioz/winui-todolist) ⭐ 1 | 🐛 0 | 🌐 C# | 📅 2026-01-06 <sup>`FOSS`</sup>
@@ -1028,28 +1028,28 @@ Last 80 apps that were recently added to list!
 
 ## 🎨 Personalization
 
-* `WDM` [Lively Wallpaper](https://github.com/lively-community/lively) ⭐ 20,262 | 🐛 413 | 🌐 C# | 📅 2026-09-30 <sup>`FOSS`</sup>
-* `WDM` [Magpie](https://github.com/Blinue/Magpie) ⭐ 16,675 | 🐛 115 | 🌐 HLSL | 📅 2026-11-30 <sup>`FOSS`</sup>
-* `WDA` [DeskBox](https://github.com/Tianyu199509/DeskBox) ⭐ 10,117 | 🐛 117 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
-* `WDM` [Mica For Everyone](https://github.com/MicaForEveryone/MicaForEveryone) ⭐ 5,289 | 🐛 184 | 🌐 C# | 📅 2026-11-28 <sup>`FOSS`</sup>
-* `WD` [WinPaletter](https://github.com/Abdelrhman-AK/WinPaletter) ⭐ 1,927 | 🐛 5 | 🌐 C# | 📅 2026-10-31 <sup>`FOSS`</sup>
-* `WD` [Rebound](https://github.com/IviriusCommunity/Rebound) ⭐ 872 | 🐛 16 | 🌐 C# | 📅 2026-11-29 <sup>`FOSS`</sup>
-* `WDM` `WDA` [AppGroup](https://github.com/iandiv/AppGroup) ⭐ 806 | 🐛 20 | 🌐 C# | 📅 2026-11-27 <sup>`FOSS`</sup>
+* `WDM` [Lively Wallpaper](https://github.com/lively-community/lively) ⭐ 20,269 | 🐛 414 | 🌐 C# | 📅 2026-09-30 <sup>`FOSS`</sup>
+* `WDM` [Magpie](https://github.com/Blinue/Magpie) ⭐ 16,698 | 🐛 115 | 🌐 HLSL | 📅 2026-12-02 <sup>`FOSS`</sup>
+* `WDA` [DeskBox](https://github.com/Tianyu199509/DeskBox) ⭐ 10,191 | 🐛 125 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
+* `WDM` [Mica For Everyone](https://github.com/MicaForEveryone/MicaForEveryone) ⭐ 5,292 | 🐛 184 | 🌐 C# | 📅 2026-11-28 <sup>`FOSS`</sup>
+* `WD` [WinPaletter](https://github.com/Abdelrhman-AK/WinPaletter) ⭐ 1,926 | 🐛 5 | 🌐 C# | 📅 2026-10-31 <sup>`FOSS`</sup>
+* `WD` [Rebound](https://github.com/IviriusCommunity/Rebound) ⭐ 874 | 🐛 16 | 🌐 C# | 📅 2026-11-29 <sup>`FOSS`</sup>
+* `WDM` `WDA` [AppGroup](https://github.com/iandiv/AppGroup) ⭐ 810 | 🐛 20 | 🌐 C# | 📅 2026-11-27 <sup>`FOSS`</sup>
 * `WDM` [AccentColorizer](https://github.com/krlvm/AccentColorizer) ⭐ 540 | 🐛 21 | 🌐 C++ | 📅 2024-06-25 <sup>`FOSS`</sup>
 * `WDM` [MotionWallpaper](https://github.com/1114656/MotionWallpaper) ⭐ 330 | 🐛 1 | 🌐 C++ | 📅 2026-10-15 <sup>`FOSS`</sup>
 * `WDM` [TranslucentSM](https://github.com/rounk-ctrl/TranslucentSM) ⚠️ Archived <sup>`FOSS`</sup> `❎`
 * `WDM` [DarkMode 2](https://github.com/Lunova-Studio/DarkMode2) ⭐ 320 | 🐛 18 | 🌐 C# | 📅 2025-12-22 <sup>`FOSS`</sup>
-* `WDM` [ChangeFolderIcon](https://github.com/YILING0013/ChangeFolderIcon) ⭐ 318 | 🐛 7 | 🌐 C# | 📅 2025-08-12 <sup>`FOSS`</sup>
+* `WDM` [ChangeFolderIcon](https://github.com/YILING0013/ChangeFolderIcon) ⭐ 317 | 🐛 7 | 🌐 C# | 📅 2025-08-12 <sup>`FOSS`</sup>
 * `WDM` [GyroShell](https://github.com/Pdawg-bytes/GyroShell) ⭐ 244 | 🐛 3 | 🌐 C# | 📅 2025-07-02 <sup>`FOSS`</sup>
 * `WDM` [Startify](https://github.com/Lixkote/Startify) ⭐ 180 | 🐛 10 | 🌐 C# | 📅 2025-11-02 <sup>`FOSS`</sup>
 * `WDM` [FontWizard](https://github.com/karnyadavdev/FontWizard) ⭐ 170 | 🐛 1 | 🌐 Python | 📅 2026-11-28 <sup>`FOSS`</sup>
 * `WDM` [Windows Custom Tile](https://github.com/fischldesu/WindowsCustomTile) ⭐ 118 | 🐛 3 | 🌐 C# | 📅 2026-07-07 <sup>`FOSS`</sup>
-* `WD` [WinIsLand](https://github.com/luolangaga/WinLand) ⭐ 87 | 🐛 6 | 🌐 C# | 📅 2026-11-23 <sup>`FOSS`</sup>
+* `WD` [WinIsLand](https://github.com/luolangaga/WinLand) ⭐ 87 | 🐛 7 | 🌐 C# | 📅 2026-11-23 <sup>`FOSS`</sup>
 * `WD` [Folder Icon Painter](https://github.com/FolderPainter/FolderIconPainter) ⭐ 69 | 🐛 1 | 🌐 C# | 📅 2026-03-23 <sup>`FOSS`</sup>
 * `WD` [YASB GUI](https://github.com/amnweb/yasb-gui) ⚠️ Archived <sup>`FOSS`</sup> `❎`
 * `WDM` [TaskbarGroupsFluent](https://github.com/Mun1to/TaskbarGroupsFluent) ⭐ 45 | 🐛 4 | 🌐 C# | 📅 2026-11-29 <sup>`FOSS`</sup>
 * `WDM` [WinFocus](https://github.com/Albresky/WinFocus) ⭐ 23 | 🐛 1 | 🌐 C# | 📅 2025-03-31 <sup>`FOSS`</sup>
-* `WD` [VirtualPaper](https://github.com/PaperHammer/VirtualPaper) ⭐ 17 | 🐛 0 | 🌐 C# | 📅 2026-11-18 <sup>`FOSS`</sup>
+* `WD` [VirtualPaper](https://github.com/PaperHammer/VirtualPaper) ⭐ 19 | 🐛 0 | 🌐 C# | 📅 2026-11-18 <sup>`FOSS`</sup>
 * `WDM` [Croak](https://github.com/MehranAkbarii/Croak) ⭐ 14 | 🐛 0 | 🌐 C++ | 📅 2023-07-22 <sup>`FOSS`</sup>
 * `WD` [Hangly-Windows](https://github.com/SharanCreatedThis/Hangly-Windows) ⭐ 13 | 🐛 11 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
 * `WD` [LegendBar](https://github.com/Baldev8910/LegendBar) ⭐ 11 | 🐛 1 | 🌐 C# | 📅 2026-07-07 <sup>`FOSS`</sup>
@@ -1057,7 +1057,7 @@ Last 80 apps that were recently added to list!
 * `WDA` [Widgets Media](https://github.com/pepeizq/Widgets-Media) ⭐ 5 | 🐛 0 | 🌐 C# | 📅 2024-07-01 <sup>`FOSS`</sup>
 * `WDM` [IconFlow](https://github.com/mishzx/IconFlow) ⭐ 4 | 🐛 0 | 🌐 C# | 📅 2026-09-11 <sup>`FOSS`</sup>
 * `WD` [Waller](https://github.com/gvastethecreator/waller) ⭐ 4 | 🐛 1 | 🌐 C# | 📅 2026-10-31 <sup>`FOSS`</sup>
-* `WD` [Binggo Wallpapers](https://github.com/hippieZhou/BinggoWallpapers) ⭐ 3 | 🐛 0 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
+* `WD` [Binggo Wallpapers](https://github.com/hippieZhou/BinggoWallpapers) ⭐ 3 | 🐛 0 | 🌐 C# | 📅 2026-12-01 <sup>`FOSS`</sup>
 * `WD` [Pulse](https://github.com/AverageCodeNerd/pulse) ⭐ 3 | 🐛 0 | 🌐 C# | 📅 2026-07-12 <sup>`FOSS`</sup>
 * `WD` [Crayon](https://github.com/xmha97/Crayon) ⭐ 2 | 🐛 1 | 🌐 Batchfile | 📅 2025-11-30 <sup>`FOSS`</sup>
 * `WDM` [Wally](https://github.com/AhmedDevEG/Wally) ⭐ 2 | 🐛 0 | 📅 2026-11-24
@@ -1099,10 +1099,10 @@ Last 80 apps that were recently added to list!
 
 * `WD` [FluentTaskScheduler](https://github.com/TRGamer-tech/FluentTaskScheduler) ⭐ 561 | 🐛 10 | 🌐 C# | 📅 2026-11-18 <sup>`FOSS`</sup>
 * `WD` [Stack Solver](https://github.com/VladM7/Stack-Solver) ⭐ 262 | 🐛 2 | 🌐 C# | 📅 2026-07-08 <sup>`FOSS`</sup>
-* `WDM` `WDA` [Koncentro](https://github.com/kun-codes/Koncentro) ⭐ 188 | 🐛 17 | 🌐 Python | 📅 2026-11-28 <sup>`FOSS`</sup>
+* `WDM` `WDA` [Koncentro](https://github.com/kun-codes/Koncentro) ⭐ 188 | 🐛 17 | 🌐 Python | 📅 2026-11-30 <sup>`FOSS`</sup>
 * `WDM` [Tonarink](https://github.com/kusutori/Tonarink) ⭐ 41 | 🐛 5 | 🌐 C# | 📅 2026-11-24 <sup>`FOSS`</sup>
-* `WD` [StoryCAD](https://github.com/storybuilder-org/StoryCAD) ⭐ 31 | 🐛 24 | 🌐 C# | 📅 2026-11-29 <sup>`FOSS`</sup>
-* `WD` [Uviewer](https://github.com/kirinonakar/Uviewer) ⭐ 20 | 🐛 0 | 🌐 C# | 📅 2026-11-28 <sup>`FOSS`</sup>
+* `WD` [StoryCAD](https://github.com/storybuilder-org/StoryCAD) ⭐ 31 | 🐛 25 | 🌐 C# | 📅 2026-12-01 <sup>`FOSS`</sup>
+* `WD` [Uviewer](https://github.com/kirinonakar/Uviewer) ⭐ 20 | 🐛 0 | 🌐 C# | 📅 2026-12-02 <sup>`FOSS`</sup>
 * `WDA` [QuickNav](https://github.com/FrozenAssassine/QuickNav) ⭐ 12 | 🐛 6 | 🌐 C# | 📅 2024-10-16 <sup>`FOSS`</sup>
 * `WD` [Panoramic](https://github.com/davidtimovski/panoramic) ⭐ 7 | 🐛 0 | 🌐 C# | 📅 2025-07-07 <sup>`FOSS`</sup>
 * `WD` [QuinSlate](https://github.com/SergeyLukashov/QuinSlate) ⭐ 7 | 🐛 0 | 🌐 C# | 📅 2026-11-09 <sup>`FOSS`</sup>
@@ -1110,9 +1110,9 @@ Last 80 apps that were recently added to list!
 * `WDM` [spoo.me](https://github.com/spoo-me/spooWASDK) ⭐ 5 | 🐛 0 | 🌐 C# | 📅 2024-02-23 <sup>`FOSS`</sup>
 * `WD` [WinUI3 File Search Engine](https://github.com/israel-dryer/WinUI3-File-Search-Engine) ⭐ 5 | 🐛 0 | 🌐 C# | 📅 2023-01-21 <sup>`FOSS`</sup>
 * `WDM` [Cipherflow](https://github.com/BradleyBao/Cipherflow) ⭐ 4 | 🐛 1 | 🌐 C# | 📅 2026-11-07 <sup>`FOSS`</sup>
+* `WD` [EasyHome3D](https://github.com/uponatime2019/EasyHome3D) ⭐ 3 | 🐛 0 | 🌐 C# | 📅 2026-09-26 <sup>`FOSS`</sup>
 * `WD` [MediaDuet](https://github.com/TIANLI0/MediaDuet) ⭐ 3 | 🐛 0 | 🌐 C++ | 📅 2026-11-25 <sup>`FOSS`</sup>
 * `WD` [StreamNumDeck](https://github.com/nikartom/StreamNumDeck) ⭐ 3 | 🐛 0 | 🌐 C# | 📅 2026-11-06 <sup>`FOSS`</sup>
-* `WD` [EasyHome3D](https://github.com/uponatime2019/EasyHome3D) ⭐ 2 | 🐛 0 | 🌐 C# | 📅 2026-09-26 <sup>`FOSS`</sup>
 * `WD` [LazyFish](https://github.com/XMuli/LazyFish) ⭐ 2 | 🐛 0 | 🌐 C# | 📅 2025-12-31 <sup>`FOSS`</sup>
 * `WDM` [SimpleCadViewer](https://github.com/uponatime2019/SimpleCadViewer) ⭐ 2 | 🐛 0 | 🌐 C# | 📅 2026-09-25 <sup>`FOSS`</sup>
 * `WDM` [SharpTimer](https://github.com/huizhiLLL/SharpTimer) ⭐ 1 | 🐛 2 | 🌐 C# | 📅 2026-07-17 <sup>`FOSS`</sup>
@@ -1175,7 +1175,7 @@ Last 80 apps that were recently added to list!
 
 ### Password Manager
 
-* `WDM` [ClientWarden](https://github.com/Cherrytree56567/ClientWarden) ⭐ 96 | 🐛 0 | 🌐 Makefile | 📅 2026-11-30 <sup>`FOSS`</sup>
+* `WDM` [ClientWarden](https://github.com/Cherrytree56567/ClientWarden) ⭐ 96 | 🐛 0 | 🌐 Makefile | 📅 2026-12-01 <sup>`FOSS`</sup>
 * `WM` [Pass11](https://github.com/LawOff/Pass11) ⭐ 59 | 🐛 2 | 🌐 Python | 📅 2023-09-28 <sup>`FOSS`</sup>
 * `WDM` [Orayo](https://github.com/barkure/Orayo) ⚠️ Archived <sup>`FOSS`</sup> `❎`
 * `WDM` [EasePass](https://github.com/FrozenAssassine/EasePass) ⭐ 21 | 🐛 13 | 🌐 C# | 📅 2026-05-06 <sup>`FOSS`</sup>
@@ -1188,15 +1188,15 @@ Last 80 apps that were recently added to list!
 
 ### VPN
 
-* `WD` [Proton VPN](https://github.com/ProtonVPN/win-app) ⭐ 2,659 | 🐛 65 | 🌐 C# | 📅 2026-11-26 <sup>`FOSS`</sup>
+* `WD` [Proton VPN](https://github.com/ProtonVPN/win-app) ⭐ 2,662 | 🐛 65 | 🌐 C# | 📅 2026-11-26 <sup>`FOSS`</sup>
 * `WDM` [Tailscale Client](https://github.com/uwu/tailscale-client) ⭐ 69 | 🐛 4 | 🌐 C# | 📅 2025-05-16 <sup>`FOSS`</sup>
 * `WD` [Atoll VPN](https://github.com/kaoshipaws/atollvpn) ⭐ 13 | 🐛 1 | 📅 2026-07-11
 
 ### Other
 
-* `WDM` [AppControl Manager](https://github.com/HotCakeX/Harden-Windows-Security) ⭐ 4,874 | 🐛 14 | 🌐 C# | 📅 2026-11-28 <sup>`FOSS`</sup>
+* `WDM` [AppControl Manager](https://github.com/HotCakeX/Harden-Windows-Security) ⭐ 4,876 | 🐛 14 | 🌐 C# | 📅 2026-12-01 <sup>`FOSS`</sup>
 * `WD` [XrayUI](https://github.com/PhoenixNil/XrayUI-dev) ⭐ 685 | 🐛 5 | 🌐 C# | 📅 2026-11-29 <sup>`FOSS`</sup>
-* `WD` [Swell Proxy](https://github.com/yaog6700-bit/Swell-Proxy) ⭐ 491 | 🐛 0 | 🌐 C# | 📅 2026-11-27 <sup>`FOSS`</sup>
+* `WD` [Swell Proxy](https://github.com/yaog6700-bit/Swell-Proxy) ⭐ 495 | 🐛 0 | 🌐 C# | 📅 2026-12-01 <sup>`FOSS`</sup>
 * `WDM` [SecureFolderFS](https://github.com/securefolderfs-community/SecureFolderFS) ⭐ 288 | 🐛 7 | 🌐 C# | 📅 2026-11-23 <sup>`FOSS`</sup>
 * `WDM` [CDPI UI](https://github.com/Storik4pro/cdpiui) ⭐ 131 | 🐛 10 | 🌐 C# | 📅 2026-09-17 <sup>`FOSS`</sup>
 * `WD` [SecureAppLocker](https://github.com/osmanonurkoc/SecureAppLocker) ⭐ 56 | 🐛 0 | 🌐 C# | 📅 2026-09-18 <sup>`FOSS`</sup>
@@ -1250,9 +1250,9 @@ Last 80 apps that were recently added to list!
 
 ### Calculators
 
-* `WDM` [Windows Calculator](https://github.com/Microsoft/calculator) ⭐ 31,105 | 🐛 487 | 🌐 C# | 📅 2026-10-23 <sup>`FOSS`</sup>
+* `WDM` [Windows Calculator](https://github.com/Microsoft/calculator) ⭐ 31,103 | 🐛 484 | 🌐 C# | 📅 2026-12-01 <sup>`FOSS`</sup>
 * `WDM` [Lamina](https://github.com/Chill-Astro/Lamina-Calculator) ⭐ 22 | 🐛 0 | 🌐 C# | 📅 2026-11-01 <sup>`FOSS`</sup>
-* `WDM` [Fluent Math](https://github.com/cechout/fluent-math) ⭐ 6 | 🐛 8 | 🌐 C# | 📅 2026-11-24 <sup>`FOSS`</sup>
+* `WDM` [Fluent Math](https://github.com/cechout/fluent-math) ⭐ 6 | 🐛 6 | 🌐 C# | 📅 2026-12-02 <sup>`FOSS`</sup>
 * `WD` [Calculator](https://github.com/fanioz/calculator) ⭐ 0 | 🐛 0 | 🌐 C# | 📅 2026-01-01 <sup>`FOSS`</sup>
 * `WDA` [Trayulator](https://github.com/Tray-Land/trayulator) ⭐ 0 | 🐛 1 | 🌐 Rust | 📅 2026-11-17 <sup>`FOSS`</sup>
 * `WDM` [CalcX - Advanced graphical calculator](https://apps.microsoft.com/detail/9mx92vg2g7ns) `💰`
@@ -1260,7 +1260,7 @@ Last 80 apps that were recently added to list!
 ### Device Info / Monitors
 
 * `WDM` [Disk Info](https://github.com/MicaApps/DiskInfo) ⭐ 200 | 🐛 35 | 🌐 C++ | 📅 2024-03-29 <sup>`FOSS`</sup>
-* `WD` [Fluent Sensors](https://github.com/cechout/fluent-sensors) ⭐ 183 | 🐛 7 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
+* `WD` [Fluent Sensors](https://github.com/cechout/fluent-sensors) ⭐ 183 | 🐛 36 | 🌐 C# | 📅 2026-12-02 <sup>`FOSS`</sup>
 * `WD` [Anemos](https://github.com/hockerschwan/Anemos) ⚠️ Archived <sup>`FOSS`</sup>
 * `WD` [VRAMonitor](https://github.com/jin6yang/VRAMonitor) ⭐ 3 | 🐛 2 | 🌐 C# | 📅 2026-03-30 <sup>`FOSS`</sup>
 * `WD` [WinDirectoryStats](https://github.com/uponatime2019/WinDirectoryStats) ⭐ 3 | 🐛 0 | 🌐 C# | 📅 2026-09-25 <sup>`FOSS`</sup>
@@ -1279,14 +1279,14 @@ Last 80 apps that were recently added to list!
 
 ### Optimizer / Cleaners
 
-* `WDM` [Win11Debloat](https://github.com/Raphire/Win11Debloat) ⭐ 64,051 | 🐛 35 | 🌐 PowerShell | 📅 2026-11-15 <sup>`FOSS`</sup>
-* `WD` [Winhance](https://github.com/memstechtips/Winhance) ⭐ 15,232 | 🐛 6 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
-* `WDM` [optimizerDuck](https://github.com/itsfatduck/optimizerDuck) ⭐ 13,664 | 🐛 6 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
-* `WDM` [FluentCleaner](https://github.com/builtbybel/FluentCleaner) ⭐ 7,827 | 🐛 15 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
+* `WDM` [Win11Debloat](https://github.com/Raphire/Win11Debloat) ⭐ 64,139 | 🐛 35 | 🌐 PowerShell | 📅 2026-11-15 <sup>`FOSS`</sup>
+* `WD` [Winhance](https://github.com/memstechtips/Winhance) ⭐ 15,260 | 🐛 6 | 🌐 C# | 📅 2026-12-01 <sup>`FOSS`</sup>
+* `WDM` [optimizerDuck](https://github.com/itsfatduck/optimizerDuck) ⭐ 13,769 | 🐛 7 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
+* `WDM` [FluentCleaner](https://github.com/builtbybel/FluentCleaner) ⭐ 7,857 | 🐛 20 | 🌐 C# | 📅 2026-12-01 <sup>`FOSS`</sup>
 * `WDM` [EvolveOS Optimizer](https://github.com/EvolveOS-Software/EvolveOS_Optimizer_V3.0) ⭐ 12 | 🐛 0 | 🌐 C# | 📅 2026-10-22 <sup>`FOSS`</sup>
 * `WDM` [cleanup](https://github.com/wiredincorp/cleanup) ⭐ 2 | 🐛 0 | 🌐 C# | 📅 2026-11-29 <sup>`FOSS`</sup>
 * `WD` [Deguffer](https://github.com/BootBlock/Deguffer) ⭐ 1 | 🐛 454 | 🌐 C# | 📅 2026-11-28 <sup>`FOSS`</sup>
-* `WDM` [FormatDiskPro](https://github.com/xfiberex/FormatDiskPro) ⭐ 0 | 🐛 0 | 🌐 C# | 📅 2026-11-11 <sup>`FOSS`</sup>
+* `WDM` [FormatDiskPro](https://github.com/xfiberex/FormatDiskPro) ⭐ 0 | 🐛 2 | 🌐 C# | 📅 2026-12-01 <sup>`FOSS`</sup>
 * `WDM` [Windows Privacy Automator](https://github.com/BenOnSocial/WindowsPrivacyAutomator) ⭐ 0 | 🐛 0 | 🌐 C# | 📅 2026-10-27 <sup>`FOSS`</sup>
 * `WDM` [Cleaner for PC](https://apps.microsoft.com/detail/9nj3nwt4k0h6) `💰`
 * `WD` [Deep Cleaner](https://apps.microsoft.com/detail/9nkr15105t05) `💰`
@@ -1304,7 +1304,7 @@ Last 80 apps that were recently added to list!
 
 ## 🈵 Translators
 
-* `WDM` [LiveCaptions Translator](https://github.com/SakiRinn/LiveCaptions-Translator) ⭐ 4,150 | 🐛 27 | 🌐 C# | 📅 2026-08-17 <sup>`FOSS`</sup>
+* `WDM` [LiveCaptions Translator](https://github.com/SakiRinn/LiveCaptions-Translator) ⭐ 4,160 | 🐛 27 | 🌐 C# | 📅 2026-08-17 <sup>`FOSS`</sup>
 * `WDM` [Flint](https://github.com/sh0ckj0ckey/Flint) ⭐ 38 | 🐛 4 | 🌐 C# | 📅 2026-03-17 <sup>`FOSS`</sup>
 * `WDM` [Transhef](https://github.com/shfrlabs/Transhef) ⚠️ Archived <sup>`FOSS`</sup> `❎`
 * `WDM` [WordWeaver](https://github.com/itsWindows11/WordWeaver) ⭐ 19 | 🐛 0 | 🌐 C# | 📅 2023-12-02 <sup>`FOSS`</sup>
@@ -1317,78 +1317,78 @@ Last 80 apps that were recently added to list!
 
 ## 🈵 Transcribe
 
-* `WDM` [VideoCaptioner](https://github.com/WEIFENG2333/VideoCaptioner) ⭐ 16,669 | 🐛 221 | 🌐 Python | 📅 2026-09-12 <sup>`FOSS`</sup>
-* `WDM` [AsrTools](https://github.com/WEIFENG2333/AsrTools) ⭐ 3,519 | 🐛 23 | 🌐 Python | 📅 2025-11-25 <sup>`FOSS`</sup>
+* `WDM` [VideoCaptioner](https://github.com/WEIFENG2333/VideoCaptioner) ⭐ 16,681 | 🐛 221 | 🌐 Python | 📅 2026-09-12 <sup>`FOSS`</sup>
+* `WDM` [AsrTools](https://github.com/WEIFENG2333/AsrTools) ⭐ 3,521 | 🐛 23 | 🌐 Python | 📅 2025-11-25 <sup>`FOSS`</sup>
 * `WDA` [FastTranscribe](https://apps.microsoft.com/detail/9n6smgczrpcj)
 
 <sub>[📑 Table Of Contents](#-table-of-contents)</sub>
 
 ## 🔧 Utilities
 
-* `WDM` [NanaZip](https://github.com/M2Team/NanaZip) ⭐ 16,466 | 🐛 414 | 🌐 C++ | 📅 2026-11-30 <sup>`FOSS`</sup>
-* `WD` [Everything Toolbar](https://github.com/srwi/EverythingToolbar) ⭐ 15,148 | 🐛 36 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
-* `WDM` `WDA` [CompactGUI](https://github.com/IridiumIO/CompactGUI) ⭐ 9,501 | 🐛 77 | 🌐 Visual Basic .NET | 📅 2026-10-24 <sup>`FOSS`</sup>
-* `WD` [Tuba Toolbox](https://github.com/luolangaga/tubatools) ⭐ 6,532 | 🐛 14 | 🌐 C# | 📅 2026-11-29 <sup>`FOSS`</sup>
-* `WDM` [RyTuneX](https://github.com/rayenghanmi/RyTuneX) ⭐ 5,664 | 🐛 1 | 🌐 C# | 📅 2026-10-21 <sup>`FOSS`</sup>
-* `WDM` [SyncClipboard](https://github.com/Jeric-X/SyncClipboard) ⭐ 5,287 | 🐛 12 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
-* `WDM` [Text-Grab](https://github.com/TheJoeFin/Text-Grab) ⭐ 5,103 | 🐛 75 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
-* `WDM` [Context Menu Manager Plus](https://github.com/PLFJY/ContextMenuMgr) ⭐ 3,768 | 🐛 12 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
-* `WDM` [Sefirah](https://github.com/shrimqy/Sefirah) ⭐ 3,144 | 🐛 174 | 🌐 C# | 📅 2026-11-20 <sup>`FOSS`</sup>
-* `WDM` [MyComputerManager](https://github.com/1357310795/MyComputerManager) ⭐ 3,118 | 🐛 9 | 🌐 C# | 📅 2022-12-18 <sup>`FOSS`</sup>
-* `WDM` [Universal x86 Tuning Utility](https://github.com/JamesCJ60/Universal-x86-Tuning-Utility) ⭐ 2,962 | 🐛 19 | 🌐 HLSL | 📅 2026-11-29 <sup>`FOSS`</sup>
-* `WDM` [Lenovo Legion Toolkit](https://github.com/LenovoLegionToolkit-Team/LenovoLegionToolkit) ⭐ 2,673 | 🐛 33 | 🌐 C# | 📅 2026-11-19 <sup>`FOSS`</sup>
-* `WDM` [iPhoneMirror](https://github.com/RayrenSX/iPhoneMirror) ⭐ 2,271 | 🐛 2 | 🌐 C# | 📅 2026-11-27 <sup>`FOSS`</sup>
-* `WDM` [APK Installer](https://github.com/Paving-Base/APK-Installer) ⭐ 1,729 | 🐛 21 | 🌐 C# | 📅 2026-11-29 <sup>`FOSS`</sup>
+* `WDM` [NanaZip](https://github.com/M2Team/NanaZip) ⭐ 16,492 | 🐛 415 | 🌐 C++ | 📅 2026-12-01 <sup>`FOSS`</sup>
+* `WD` [Everything Toolbar](https://github.com/srwi/EverythingToolbar) ⭐ 15,164 | 🐛 36 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
+* `WDM` `WDA` [CompactGUI](https://github.com/IridiumIO/CompactGUI) ⭐ 9,531 | 🐛 79 | 🌐 Visual Basic .NET | 📅 2026-10-24 <sup>`FOSS`</sup>
+* `WD` [Tuba Toolbox](https://github.com/luolangaga/tubatools) ⭐ 6,553 | 🐛 14 | 🌐 C# | 📅 2026-12-02 <sup>`FOSS`</sup>
+* `WDM` [RyTuneX](https://github.com/rayenghanmi/RyTuneX) ⭐ 5,666 | 🐛 1 | 🌐 C# | 📅 2026-10-21 <sup>`FOSS`</sup>
+* `WDM` [SyncClipboard](https://github.com/Jeric-X/SyncClipboard) ⭐ 5,303 | 🐛 12 | 🌐 C# | 📅 2026-12-02 <sup>`FOSS`</sup>
+* `WDM` [Text-Grab](https://github.com/TheJoeFin/Text-Grab) ⭐ 5,103 | 🐛 76 | 🌐 C# | 📅 2026-12-02 <sup>`FOSS`</sup>
+* `WDM` [Context Menu Manager Plus](https://github.com/PLFJY/ContextMenuMgr) ⭐ 3,773 | 🐛 12 | 🌐 C# | 📅 2026-12-02 <sup>`FOSS`</sup>
+* `WDM` [Sefirah](https://github.com/shrimqy/Sefirah) ⭐ 3,145 | 🐛 175 | 🌐 C# | 📅 2026-11-20 <sup>`FOSS`</sup>
+* `WDM` [MyComputerManager](https://github.com/1357310795/MyComputerManager) ⭐ 3,119 | 🐛 9 | 🌐 C# | 📅 2022-12-18 <sup>`FOSS`</sup>
+* `WDM` [Universal x86 Tuning Utility](https://github.com/JamesCJ60/Universal-x86-Tuning-Utility) ⭐ 2,966 | 🐛 19 | 🌐 HLSL | 📅 2026-11-29 <sup>`FOSS`</sup>
+* `WDM` [Lenovo Legion Toolkit](https://github.com/LenovoLegionToolkit-Team/LenovoLegionToolkit) ⭐ 2,682 | 🐛 35 | 🌐 C# | 📅 2026-11-19 <sup>`FOSS`</sup>
+* `WDM` [iPhoneMirror](https://github.com/RayrenSX/iPhoneMirror) ⭐ 2,287 | 🐛 5 | 🌐 C# | 📅 2026-12-01 <sup>`FOSS`</sup>
+* `WDM` [APK Installer](https://github.com/Paving-Base/APK-Installer) ⭐ 1,730 | 🐛 21 | 🌐 C# | 📅 2026-11-29 <sup>`FOSS`</sup>
 * `WDM` [Energy Star X](https://github.com/JasonWei512/EnergyStarX) ⭐ 1,227 | 🐛 32 | 🌐 C# | 📅 2026-02-08 <sup>`FOSS`</sup>
-* `WDM` [ThreeFingerDragOnWindows](https://github.com/ClementGre/ThreeFingerDragOnWindows) ⭐ 1,186 | 🐛 29 | 🌐 C# | 📅 2026-10-25 <sup>`FOSS`</sup>
-* `WDM` [MagicPods](https://github.com/steam3d/MagicPods-Windows) ⭐ 898 | 🐛 43 | 📅 2026-09-22
+* `WDM` [ThreeFingerDragOnWindows](https://github.com/ClementGre/ThreeFingerDragOnWindows) ⭐ 1,187 | 🐛 30 | 🌐 C# | 📅 2026-10-25 <sup>`FOSS`</sup>
+* `WDM` [MagicPods](https://github.com/steam3d/MagicPods-Windows) ⭐ 901 | 🐛 43 | 📅 2026-09-22
 * `WDM` [FastCopy](https://github.com/HO-COOH/FastCopy) ⭐ 721 | 🐛 30 | 🌐 C++ | 📅 2026-11-30 <sup>`FOSS`</sup>
 * `WDM` [fHash](https://github.com/sunjw/fhash) ⭐ 466 | 🐛 0 | 🌐 C++ | 📅 2026-11-23 <sup>`FOSS`</sup>
 * `WDM` [Starlight GUI](https://github.com/OpenStarlight/StarlightGUI) ⭐ 444 | 🐛 2 | 🌐 C++ | 📅 2026-10-30 <sup>`FOSS`</sup>
 * `WDM` `WDA` [EverythingQuickSearch](https://github.com/PinchToDebug/EverythingQuickSearch) ⭐ 327 | 🐛 3 | 🌐 C# | 📅 2026-03-26 <sup>`FOSS`</sup>
 * `WDM` [EasyTidy](https://github.com/EasyTidy/EasyTidy) ⭐ 326 | 🐛 0 | 🌐 C# | 📅 2026-08-23 <sup>`FOSS`</sup>
 * `WDM` [IT Admin Toolkit](https://github.com/nkasco/IT-Admin-Toolkit-WinUI) ⭐ 275 | 🐛 14 | 🌐 PowerShell | 📅 2026-02-14 <sup>`FOSS`</sup>
-* `WDM` [FormatMaster](https://github.com/Gu-0312/FormatMaster-EN) ⭐ 256 | 🐛 9 | 🌐 Python | 📅 2026-08-21 <sup>`FOSS`</sup>
+* `WDM` [FormatMaster](https://github.com/Gu-0312/FormatMaster-EN) ⭐ 255 | 🐛 9 | 🌐 Python | 📅 2026-08-21 <sup>`FOSS`</sup>
 * `WDA` [Awqat-Salaat](https://github.com/Khiro95/Awqat-Salaat) ⭐ 245 | 🐛 20 | 🌐 C# | 📅 2026-11-27 <sup>`FOSS`</sup>
 * `WDM` [barcodrod.io](https://github.com/MarkHopper24/barcodrod.io) ⭐ 231 | 🐛 2 | 🌐 C# | 📅 2026-11-10 <sup>`FOSS`</sup>
 * `WDM` [MyPhone](https://github.com/BestOwl/MyPhone) ⭐ 225 | 🐛 15 | 🌐 C# | 📅 2022-12-22 <sup>`FOSS`</sup>
 * `WDM` [LauncherX](https://github.com/Apollo199999999/LauncherX) ⭐ 200 | 🐛 6 | 🌐 C# | 📅 2026-01-07 <sup>`FOSS`</sup>
-* `WDM` [Symbolic11](https://github.com/Benisgo/Symbolic11) ⭐ 189 | 🐛 8 | 🌐 C# | 📅 2025-06-02 <sup>`FOSS`</sup>
-* `WDM` [NanaGet](https://github.com/M2Team/NanaGet) ⭐ 186 | 🐛 6 | 🌐 C++ | 📅 2026-11-23 <sup>`FOSS`</sup>
+* `WDM` [Symbolic11](https://github.com/Benisgo/Symbolic11) ⭐ 190 | 🐛 8 | 🌐 C# | 📅 2025-06-02 <sup>`FOSS`</sup>
+* `WDM` [NanaGet](https://github.com/M2Team/NanaGet) ⭐ 186 | 🐛 6 | 🌐 C++ | 📅 2026-12-01 <sup>`FOSS`</sup>
 * `WDM` [GoAwayEdge](https://github.com/valnoxy/GoAwayEdge) ⭐ 175 | 🐛 11 | 🌐 C# | 📅 2026-09-25 <sup>`FOSS`</sup>
 * `WDM` [Registry Editor Valley](https://github.com/0x5bfa/RegistryEditor) ⭐ 151 | 🐛 0 | 🌐 C# | 📅 2026-11-10 <sup>`FOSS`</sup>
-* `WD` [Tiny Clips](https://github.com/jamesmontemagno/tiny-clips) ⭐ 145 | 🐛 7 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
+* `WD` [Tiny Clips](https://github.com/jamesmontemagno/tiny-clips) ⭐ 145 | 🐛 8 | 🌐 C# | 📅 2026-12-02 <sup>`FOSS`</sup>
 * `WDM` [SimpleList](https://github.com/aiguoli/SimpleList) ⭐ 141 | 🐛 4 | 🌐 C# | 📅 2026-09-09 <sup>`FOSS`</sup>
 * `WDM` [OpenSense](https://github.com/archivesteak/opensense) ⭐ 131 | 🐛 29 | 🌐 C# | 📅 2026-10-27 <sup>`FOSS`</sup>
-* `WDM` [Saku Overclock](https://github.com/Erruar/Saku-Overclock) ⭐ 119 | 🐛 0 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
-* `WDM` [Simple QR Code Maker](https://github.com/TheJoeFin/Simple-QR-Code-Maker) ⭐ 119 | 🐛 3 | 🌐 C# | 📅 2026-11-28 `📆` <sup>`FOSS`</sup>
-* `WDM` [Aura Click](https://github.com/ryanlua/auraclick) ⭐ 108 | 🐛 10 | 🌐 C# | 📅 2026-11-24 <sup>`FOSS`</sup>
-* `WDM` [FolderRewind](https://github.com/Leafuke/FolderRewind) ⭐ 103 | 🐛 5 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
-* `WDM` [IRCameraView](https://github.com/Iemand005/IRCameraView) ⭐ 99 | 🐛 9 | 🌐 C# | 📅 2026-10-02 <sup>`FOSS`</sup>
+* `WDM` [Saku Overclock](https://github.com/Erruar/Saku-Overclock) ⭐ 120 | 🐛 0 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
+* `WDM` [Simple QR Code Maker](https://github.com/TheJoeFin/Simple-QR-Code-Maker) ⭐ 120 | 🐛 3 | 🌐 C# | 📅 2026-11-28 `📆` <sup>`FOSS`</sup>
+* `WDM` [Aura Click](https://github.com/ryanlua/auraclick) ⭐ 108 | 🐛 10 | 🌐 C# | 📅 2026-12-02 <sup>`FOSS`</sup>
+* `WDM` [FolderRewind](https://github.com/Leafuke/FolderRewind) ⭐ 102 | 🐛 5 | 🌐 C# | 📅 2026-12-01 <sup>`FOSS`</sup>
+* `WDM` [IRCameraView](https://github.com/Iemand005/IRCameraView) ⭐ 99 | 🐛 8 | 🌐 C# | 📅 2026-12-01 <sup>`FOSS`</sup>
 * `WDM` [Amethyst](https://github.com/KinectToVR/Amethyst) ⭐ 97 | 🐛 0 | 🌐 C# | 📅 2026-04-02 <sup>`FOSS`</sup>
 * `WDM` [Services Manager](https://github.com/sky22333/services) ⭐ 93 | 🐛 0 | 🌐 C# | 📅 2026-07-12 <sup>`FOSS`</sup>
+* `WDM` [EncoDeck](https://github.com/TIANLI0/EncoDeck) ⭐ 89 | 🐛 3 | 🌐 C# | 📅 2026-12-01 <sup>`FOSS`</sup>
 * `WDM` [SATLI](https://github.com/GaBoron/SATLI) ⭐ 88 | 🐛 0 | 🌐 C# | 📅 2026-11-23 <sup>`FOSS`</sup>
-* `WDM` [EncoDeck](https://github.com/TIANLI0/EncoDeck) ⭐ 87 | 🐛 2 | 🌐 C# | 📅 2026-11-29 <sup>`FOSS`</sup>
 * `WD` [HashTool](https://github.com/KiyanYang/DotVast.HashTool.WinUI) ⭐ 87 | 🐛 0 | 🌐 C# | 📅 2025-09-19 <sup>`FOSS`</sup>
 * `WD` [WSAppBak](https://github.com/MadCkull/WSAppBak) ⭐ 78 | 🐛 5 | 🌐 C# | 📅 2026-11-20 <sup>`FOSS`</sup>
-* `WDM` [Starshot](https://github.com/loliri/Starshot) ⭐ 74 | 🐛 3 | 🌐 C# | 📅 2026-11-26 <sup>`FOSS`</sup>
-* `WDM` [AutoOS](https://github.com/tinodin/AutoOS) ⭐ 73 | 🐛 2 | 🌐 C# | 📅 2026-11-27 <sup>`FOSS`</sup>
+* `WDM` [Starshot](https://github.com/loliri/Starshot) ⭐ 74 | 🐛 3 | 🌐 C# | 📅 2026-12-01 <sup>`FOSS`</sup>
+* `WDM` [AutoOS](https://github.com/tinodin/AutoOS) ⭐ 73 | 🐛 6 | 🌐 C# | 📅 2026-12-01 <sup>`FOSS`</sup>
 * `WDM` [CryptoTracker](https://github.com/ismaelestalayo/CryptoTracker) ⭐ 70 | 🐛 8 | 🌐 C# | 📅 2025-01-25 <sup>`FOSS`</sup>
-* `WDM` [GestureSign v2](https://github.com/Tomclanc/GestureSignv2) ⭐ 69 | 🐛 6 | 🌐 C# | 📅 2026-11-29 <sup>`FOSS`</sup>
-* `WDM` [AtlasOS Toolbox](https://github.com/Atlas-OS/atlas-toolbox) ⭐ 62 | 🐛 10 | 🌐 C# | 📅 2026-11-27 <sup>`FOSS`</sup>
+* `WDM` [GestureSign v2](https://github.com/Tomclanc/GestureSignv2) ⭐ 68 | 🐛 6 | 🌐 C# | 📅 2026-12-02 <sup>`FOSS`</sup>
+* `WDM` [AtlasOS Toolbox](https://github.com/Atlas-OS/atlas-toolbox) ⭐ 62 | 🐛 11 | 🌐 C# | 📅 2026-11-27 <sup>`FOSS`</sup>
 * `WDM` [Fontager](https://github.com/ysfemreAlbyrk/Fontager) ⭐ 55 | 🐛 2 | 🌐 C# | 📅 2026-08-27 <sup>`FOSS`</sup>
-* `WD` [PatchLight](https://github.com/G4SBO/PatchLight) ⭐ 53 | 🐛 1 | 🌐 C# | 📅 2026-11-09 <sup>`FOSS`</sup>
-* `WD` [AudioPlaybackConnector2](https://github.com/N0ahTM/AudioPlaybackConnector2) ⭐ 52 | 🐛 4 | 🌐 C++ | 📅 2026-11-29 <sup>`FOSS`</sup>
-* `WD` [FlowEncode](https://github.com/frankie1024/FlowEncode) ⭐ 37 | 🐛 1 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
+* `WD` [PatchLight](https://github.com/G4SBO/PatchLight) ⭐ 54 | 🐛 1 | 🌐 C# | 📅 2026-11-09 <sup>`FOSS`</sup>
+* `WD` [AudioPlaybackConnector2](https://github.com/N0ahTM/AudioPlaybackConnector2) ⭐ 52 | 🐛 6 | 🌐 C++ | 📅 2026-12-01 <sup>`FOSS`</sup>
+* `WD` [FlowEncode](https://github.com/frankie1024/FlowEncode) ⭐ 38 | 🐛 1 | 🌐 C# | 📅 2026-12-01 <sup>`FOSS`</sup>
 * `WD` [IntuneCommander](https://github.com/adamgell/IntuneCommander) ⭐ 36 | 🐛 2 | 🌐 C# | 📅 2026-10-19 <sup>`FOSS`</sup>
 * `WDM` [SUBSTitute](https://github.com/sungaila/SUBSTitute) ⭐ 33 | 🐛 5 | 🌐 C# | 📅 2026-11-16 <sup>`FOSS`</sup>
 * `WDM` [UFCase](https://github.com/seven-mile/UFCase) ⭐ 33 | 🐛 4 | 🌐 C++ | 📅 2026-09-23 <sup>`FOSS`</sup>
 * `WDM` [Universal Analog Input](https://github.com/Ritonton/UniversalAnalogInput) ⭐ 33 | 🐛 1 | 🌐 C# | 📅 2026-05-27 <sup>`FOSS`</sup>
 * `WDM` [Remote Toolbox](https://github.com/sixiaolong1117/WinWoL) ⭐ 31 | 🐛 2 | 🌐 C# | 📅 2026-07-05 <sup>`FOSS`</sup>
 * `WDM` [Fluentver](https://github.com/Tech5G5G/Fluentver) ⭐ 29 | 🐛 2 | 🌐 C# | 📅 2026-11-18 <sup>`FOSS`</sup>
-* `WD` [Translator Overlay](https://github.com/OKTW-Network/Translator-Overlay) ⭐ 26 | 🐛 0 | 🌐 Rust | 📅 2026-11-30 <sup>`FOSS`</sup>
+* `WDA` [AutoCenter](https://github.com/jihedkdiss/AutoCenter) ⭐ 26 | 🐛 6 | 🌐 C# | 📅 2026-10-31 <sup>`FOSS`</sup>
+* `WD` [Translator Overlay](https://github.com/OKTW-Network/Translator-Overlay) ⭐ 26 | 🐛 0 | 🌐 Rust | 📅 2026-12-01 <sup>`FOSS`</sup>
 * `WD` [ActionRepeater](https://github.com/sibber5/ActionRepeater) ⭐ 25 | 🐛 0 | 🌐 C# | 📅 2025-03-17 <sup>`FOSS`</sup>
-* `WDA` [AutoCenter](https://github.com/jihedkdiss/AutoCenter) ⭐ 25 | 🐛 6 | 🌐 C# | 📅 2026-10-31 <sup>`FOSS`</sup>
 * `WDM` [LTOG](https://github.com/rlaphoenix/LTOG) ⭐ 25 | 🐛 4 | 🌐 C# | 📅 2026-10-16 <sup>`FOSS`</sup>
 * `WD` [Ping Legacy](https://github.com/avikeid2007/Ping-Legacy) ⭐ 25 | 🐛 0 | 🌐 C# | 📅 2026-10-07 <sup>`FOSS`</sup>
 * `WDA` [Rufus Next](https://github.com/rasyidf/rufus-next) ⭐ 25 | 🐛 1 | 🌐 C# | 📅 2026-09-21 `📆` <sup>`FOSS`</sup>
@@ -1399,7 +1399,7 @@ Last 80 apps that were recently added to list!
 * `WDM` [Conscript](https://github.com/sh0ckj0ckey/Conscripts) ⭐ 21 | 🐛 0 | 🌐 C# | 📅 2026-06-20 <sup>`FOSS`</sup>
 * `WD` [Trowser](https://github.com/TheJoeFin/trowser) ⭐ 19 | 🐛 0 | 🌐 C# | 📅 2026-08-13 <sup>`FOSS`</sup>
 * `WD` [ArcticControl](https://github.com/paulober/ArcticControl) ⭐ 18 | 🐛 1 | 🌐 C# | 📅 2024-06-16 <sup>`FOSS`</sup>
-* `WD` [Ha Companion Windows](https://github.com/Elias0505/ha-companion-windows) ⭐ 17 | 🐛 12 | 🌐 C# | 📅 2026-11-12 <sup>`FOSS`</sup>
+* `WD` [Ha Companion Windows](https://github.com/Elias0505/ha-companion-windows) ⭐ 18 | 🐛 12 | 🌐 C# | 📅 2026-11-12 <sup>`FOSS`</sup>
 * `WDM` [ThrowObjectDetectionWinUI](https://github.com/0Kirby/ThrowObjectDetectionWinUI) ⭐ 16 | 🐛 1 | 🌐 C# | 📅 2023-07-02 <sup>`FOSS`</sup>
 * `WD` [UniversalConverter X](https://github.com/SysAdminDoc/UniversalConverterX) ⭐ 16 | 🐛 2 | 🌐 Python | 📅 2026-11-19 <sup>`FOSS`</sup>
 * `WDM` [Windows Hot Corners](https://github.com/bwya77/Windows-Hot-Corners) ⭐ 16 | 🐛 1 | 🌐 C# | 📅 2026-07-09 <sup>`FOSS`</sup>
@@ -1408,16 +1408,16 @@ Last 80 apps that were recently added to list!
 * `WDM` [Jump List Manager](https://github.com/0x5bfa/JumpListManager) ⭐ 15 | 🐛 2 | 🌐 C# | 📅 2026-03-15 <sup>`FOSS`</sup>
 * `WD` [Task Scheduler Studio](https://github.com/MarkHopper24/Task-Scheduler-Studio) ⭐ 15 | 🐛 0 | 🌐 C# | 📅 2026-08-06 <sup>`FOSS`</sup>
 * `WDM` [Utils for Nearby Sharing](https://github.com/nearby-sharing/windows) ⭐ 15 | 🐛 1 | 🌐 C# | 📅 2026-11-15 <sup>`FOSS`</sup>
+* `WDM` [CarpeCast](https://github.com/jayfunc/CarpeCast) ⭐ 14 | 🐛 2 | 🌐 Kotlin | 📅 2026-08-31 <sup>`FOSS`</sup>
 * `WDM` [Service Manager](https://github.com/Chr1st1anSzech/Service-Manager) ⭐ 14 | 🐛 1 | 🌐 C# | 📅 2022-02-08 `📆` <sup>`FOSS`</sup>
-* `WDM` [CarpeCast](https://github.com/jayfunc/CarpeCast) ⭐ 13 | 🐛 2 | 🌐 Kotlin | 📅 2026-08-31 <sup>`FOSS`</sup>
-* `WDM` [Google Photos Takeout Organizer](https://github.com/itielbru/gphotos-takeout-organizer) ⭐ 13 | 🐛 5 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
+* `WDM` [Google Photos Takeout Organizer](https://github.com/itielbru/gphotos-takeout-organizer) ⭐ 13 | 🐛 8 | 🌐 C# | 📅 2026-12-01 <sup>`FOSS`</sup>
 * `WDM` [WinGlide](https://github.com/congchuahiep/WinGlide) ⭐ 12 | 🐛 0 | 🌐 Rust | 📅 2026-11-23 <sup>`FOSS`</sup>
 * `WD` [AT Installer](https://github.com/airtaxi/AT-Installer) ⭐ 11 | 🐛 0 | 🌐 C# | 📅 2026-11-26 <sup>`FOSS`</sup>
+* `WDM` [Mem Reduct WinUI](https://github.com/Pimnghi/memreduct-winui) ⭐ 11 | 🐛 2 | 🌐 C | 📅 2026-11-23 <sup>`FOSS`</sup>
 * `WDA` [MoreFlyout](https://github.com/ChenYiLins/MoreFlyout) ⭐ 11 | 🐛 0 | 🌐 C# | 📅 2026-08-23 <sup>`FOSS`</sup>
-* `WD` [Photos Backup](https://github.com/ayush5harma/google-photos-backup) ⭐ 11 | 🐛 10 | 🌐 Swift | 📅 2026-11-26 <sup>`FOSS`</sup>
+* `WD` [Photos Backup](https://github.com/ayush5harma/google-photos-backup) ⭐ 11 | 🐛 9 | 🌐 Swift | 📅 2026-12-01 <sup>`FOSS`</sup>
 * `WDM` [Clipboard Next](https://github.com/jamesmontemagno/clipboard-next) ⭐ 10 | 🐛 1 | 🌐 C# | 📅 2026-11-18 <sup>`FOSS`</sup>
-* `WDM` [Mem Reduct WinUI](https://github.com/Pimnghi/memreduct-winui) ⭐ 10 | 🐛 2 | 🌐 C | 📅 2026-11-23 <sup>`FOSS`</sup>
-* `WDA` [PredatorLite](https://github.com/XYZ1024-alt/PredatorLite) ⭐ 10 | 🐛 0 | 🌐 C# | 📅 2026-11-29 <sup>`FOSS`</sup>
+* `WDA` [PredatorLite](https://github.com/XYZ1024-alt/PredatorLite) ⭐ 10 | 🐛 0 | 🌐 C# | 📅 2026-12-01 <sup>`FOSS`</sup>
 * `WD` [NvwUpd](https://github.com/zlicdt/nvwupd) ⭐ 9 | 🐛 0 | 🌐 C# | 📅 2026-04-04 <sup>`FOSS`</sup>
 * `WD` [Bluetooth Audio Codec](https://github.com/A-BenLi06/Bluetooth-Audio-Codec-Viewer-WinUI3) ⭐ 8 | 🐛 0 | 🌐 C++ | 📅 2026-11-08 <sup>`FOSS`</sup>
 * `WD` [Angel Umbrella](https://github.com/mntone/AngelUmbrella) ⭐ 7 | 🐛 0 | 🌐 C++ | 📅 2023-01-30 <sup>`FOSS`</sup>
@@ -1425,7 +1425,7 @@ Last 80 apps that were recently added to list!
 * `WD` [LANConnect](https://github.com/WinUI-Dev/LANConnect) ⭐ 7 | 🐛 0 | 🌐 C# | 📅 2024-11-17 <sup>`FOSS`</sup>
 * `WD` [Nearclip](https://github.com/ivLis-Studio/nearclip) ⭐ 7 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
 * `WDM` [MihomoDeck](https://github.com/KarlRaphel/MihomoDeck) ⭐ 6 | 🐛 0 | 🌐 C# | 📅 2026-09-11 <sup>`FOSS`</sup>
-* `WD` [Pakko](https://github.com/pakkoapp-oss/pakko) ⭐ 6 | 🐛 2 | 🌐 C# | 📅 2026-11-24 <sup>`FOSS`</sup>
+* `WD` [Pakko](https://github.com/pakkoapp-oss/pakko) ⭐ 6 | 🐛 5 | 🌐 C# | 📅 2026-12-01 <sup>`FOSS`</sup>
 * `WDA` [Tiny Tracker](https://github.com/Bikuuuu/tiny-tracker) ⭐ 6 | 🐛 0 | 🌐 C# | 📅 2026-10-01 <sup>`FOSS`</sup>
 * `WDM` [Automated Menu Ordering System](https://github.com/abdxdev/AMOS) ⭐ 5 | 🐛 0 | 🌐 C# | 📅 2026-03-24 `📆 Planned` <sup>`FOSS`</sup>
 * `WDM` [Clipboard Inspector](https://github.com/TheJoeFin/clipboard-inspector) ⭐ 5 | 🐛 0 | 🌐 C# | 📅 2026-08-20 <sup>`FOSS`</sup>
@@ -1436,7 +1436,7 @@ Last 80 apps that were recently added to list!
 * `WD` [Reframe](https://github.com/shuiandy/Reframe) ⭐ 4 | 🐛 1 | 🌐 C# | 📅 2026-10-31 <sup>`FOSS`</sup>
 * `WD` [Snaply](https://github.com/P4suta/Snaply) ⭐ 4 | 🐛 8 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
 * `WD` [ADB Manager](https://github.com/beliy26/AdbManager) ⭐ 3 | 🐛 0 | 🌐 C# | 📅 2026-11-29 <sup>`FOSS`</sup>
-* `WD` [Deckle](https://github.com/louisfifre/deckle) ⭐ 3 | 🐛 0 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
+* `WD` [Deckle](https://github.com/louisfifre/deckle) ⭐ 3 | 🐛 0 | 🌐 C# | 📅 2026-12-01 <sup>`FOSS`</sup>
 * `WD` [FileFox](https://github.com/uponatime2019/FileFox) ⭐ 3 | 🐛 0 | 🌐 C# | 📅 2026-09-25 <sup>`FOSS`</sup>
 * `WDM` [LycanZip](https://github.com/Aegisulf/LycanZip) ⭐ 3 | 🐛 0 | 🌐 C++ | 📅 2026-11-20 <sup>`FOSS`</sup>
 * `WD` [MarkdownToPDF](https://github.com/EggyStudio/MarkdownToPDF) ⭐ 3 | 🐛 0 | 🌐 C# | 📅 2026-11-08 <sup>`FOSS`</sup>
@@ -1446,16 +1446,17 @@ Last 80 apps that were recently added to list!
 * `WD` [Smoove 2.0](https://github.com/starkovskypro-code/Smoove-2.0) ⭐ 3 | 🐛 2 | 🌐 C# | 📅 2026-10-20 <sup>`FOSS`</sup>
 * `WDM` [Snipdeck](https://github.com/StuartMeeks/Snipdeck) ⭐ 3 | 🐛 3 | 🌐 C# | 📅 2026-11-23 <sup>`FOSS`</sup>
 * `WD` [Win Folder Monitor](https://github.com/uponatime2019/WinFolderMonitor) ⭐ 3 | 🐛 0 | 🌐 C# | 📅 2026-09-26 <sup>`FOSS`</sup>
-* `WDM` [Anchor Dock](https://github.com/framedparadox/anchor-dock) ⭐ 2 | 🐛 1 | 🌐 C# | 📅 2026-11-27 <sup>`FOSS`</sup>
+* `WDM` [Anchor Dock](https://github.com/framedparadox/anchor-dock) ⭐ 2 | 🐛 1 | 🌐 C# | 📅 2026-12-01 <sup>`FOSS`</sup>
 * `WD` [D3D12LookDevPTWinUI](https://github.com/shaderjp/D3D12LookDevPTWinUI3) ⭐ 2 | 🐛 0 | 🌐 C++ | 📅 2026-08-21 `📆 Planned` <sup>`FOSS`</sup>
 * `WD` [Dusk Control](https://github.com/stabldev/dusk-control) ⭐ 2 | 🐛 2 | 🌐 C# | 📅 2026-07-18 <sup>`FOSS`</sup>
 * `WD` [ewcalc](https://github.com/OldCrow/ewcalc) ⭐ 2 | 🐛 1 | 🌐 C++ | 📅 2026-11-27 <sup>`FOSS`</sup>
-* `WDM` [FluenityHub](https://github.com/FluenityHub/FluenityHub) ⭐ 2 | 🐛 0 | 🌐 C# | 📅 2026-11-10 <sup>`FOSS`</sup>
+* `WDM` [FluenityHub](https://github.com/FluenityHub/FluenityHub) ⭐ 2 | 🐛 0 | 🌐 C# | 📅 2026-12-01 <sup>`FOSS`</sup>
 * `WD` [LinkTo](https://github.com/abevol/LinkTo) ⭐ 2 | 🐛 0 | 🌐 C# | 📅 2026-10-05 <sup>`FOSS`</sup>
 * `WDA` [MouseClicker](https://github.com/kavoye/MouseClicker) ⭐ 2 | 🐛 0 | 🌐 C# | 📅 2026-07-28 <sup>`FOSS`</sup>
 * `WD` [Notification Reader](https://github.com/Sudan-Dhungana/NotificationReader-WinUIApp) ⭐ 2 | 🐛 1 | 🌐 Batchfile | 📅 2026-10-06 <sup>`FOSS`</sup>
 * `WD` [RepoBackup](https://github.com/GuildOfCalamity/RepoBackup) ⭐ 2 | 🐛 0 | 🌐 C# | 📅 2025-07-20 `📆` <sup>`FOSS`</sup>
 * `WD` [SmartLinker](https://github.com/theFASTER-UNiTY/SmartLinker) ⭐ 2 | 🐛 0 | 🌐 Python | 📅 2026-08-13 <sup>`FOSS`</sup>
+* `WDM` [TrueRotate](https://github.com/BK927/true-rotate) ⭐ 2 | 🐛 0 | 🌐 C# | 📅 2026-11-03 <sup>`FOSS`</sup>
 * `WD` [UWin](https://github.com/bnsware/UWin) ⭐ 2 | 🐛 0 | 🌐 C# | 📅 2026-09-08 <sup>`FOSS`</sup>
 * `WD` [Beanotch Dock](https://github.com/giankbr/beanotch-dock) ⭐ 1 | 🐛 0 | 🌐 C# | 📅 2026-10-29 <sup>`FOSS`</sup>
 * `WD` [Better Win Clipboard](https://github.com/uponatime2019/BetterWinClipboard) ⭐ 1 | 🐛 0 | 🌐 C# | 📅 2026-09-26 <sup>`FOSS`</sup>
@@ -1473,11 +1474,9 @@ Last 80 apps that were recently added to list!
 * `WD` [ProcessKeeper](https://github.com/KangQiovo/ProcessKeeper) ⭐ 1 | 🐛 0 | 🌐 C# | 📅 2026-10-07 <sup>`FOSS`</sup>
 * `WD` [QuickMindMap](https://github.com/uponatime2019/QuickMindMap) ⭐ 1 | 🐛 0 | 🌐 C# | 📅 2026-10-08 <sup>`FOSS`</sup>
 * `WDA` [Tray Converter](https://github.com/Tray-Land/tray-converter) ⭐ 1 | 🐛 0 | 🌐 C# | 📅 2026-11-17 <sup>`FOSS`</sup>
-* `WDM` [TrueRotate](https://github.com/BK927/true-rotate) ⭐ 1 | 🐛 0 | 🌐 C# | 📅 2026-11-03 <sup>`FOSS`</sup>
 * `WD` [Win LAN Transfer](https://github.com/uponatime2019/WinLANTransfer) ⭐ 1 | 🐛 0 | 🌐 C# | 📅 2026-09-25 <sup>`FOSS`</sup>
 * `WD` [Win Power ToolBox](https://github.com/uponatime2019/WinPowerToolBox) ⭐ 1 | 🐛 0 | 🌐 C# | 📅 2026-09-26 <sup>`FOSS`</sup>
 * `WD` [WingetUSoft](https://github.com/xfiberex/WingetUSoft) ⭐ 1 | 🐛 1 | 🌐 C# | 📅 2026-11-23 <sup>`FOSS`</sup>
-* `WDM` [WinLevers](https://github.com/dimitriostzr/winlevers) ⭐ 1 | 🐛 0 | 🌐 C# | 📅 2026-11-04 <sup>`FOSS`</sup>
 * `WD` [WinScreenBrightness](https://github.com/uponatime2019/WinScreenBrightness) ⭐ 1 | 🐛 0 | 🌐 C# | 📅 2026-10-08 <sup>`FOSS`</sup>
 * `WD` [WorkTrail](https://github.com/umbertotechnopreneur/WorkTrail) ⭐ 1 | 🐛 9 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
 * `WD` [Y-HOTSPOT](https://github.com/Yokaiste/Y-HOTSPOT) ⭐ 1 | 🐛 1 | 🌐 C# | 📅 2026-03-07 <sup>`FOSS`</sup>
@@ -1487,14 +1486,15 @@ Last 80 apps that were recently added to list!
 * `WD` [DispEx](https://github.com/AlexG-4W/DispEx) ⭐ 0 | 🐛 0 | 🌐 C# | 📅 2026-06-19 <sup>`FOSS`</sup>
 * `WD` [FocusPocus](https://github.com/ezenwa/FocusPocus) ⭐ 0 | 🐛 4 | 🌐 Rust | 📅 2026-10-30 <sup>`FOSS`</sup>
 * `WDM` [Hylian Grimoire](https://github.com/Vrilya/Hylian-Grimoire) ⭐ 0 | 🐛 0 | 🌐 C# | 📅 2026-06-18 <sup>`FOSS`</sup>
-* `WD` [Jelling Battery Monitor](https://github.com/Gitsko/jelling) ⭐ 0 | 🐛 0 | 🌐 C# | 📅 2026-11-12 <sup>`FOSS`</sup>
-* `WD` [KeepPressing](https://github.com/P4suta/keep-pressing) ⭐ 0 | 🐛 4 | 🌐 C# | 📅 2026-11-29 <sup>`FOSS`</sup>
+* `WD` [Jelling Battery Monitor](https://github.com/Gitsko/jelling) ⭐ 0 | 🐛 5 | 🌐 C# | 📅 2026-12-01 <sup>`FOSS`</sup>
+* `WD` [KeepPressing](https://github.com/P4suta/keep-pressing) ⭐ 0 | 🐛 4 | 🌐 C# | 📅 2026-12-01 <sup>`FOSS`</sup>
 * `WDM` [MailTrayNotifier](https://github.com/jongcheol-pak/MailTrayNotifier) ⭐ 0 | 🐛 0 | 🌐 C# | 📅 2026-06-23 <sup>`FOSS`</sup>
 * `WD` [MtTownAll](https://github.com/torum/MtTownAll) ⭐ 0 | 🐛 0 | 🌐 C# | 📅 2026-11-10 <sup>`FOSS`</sup>
 * `WD` [PicSelect](https://github.com/Rana-Faraz/pic-select) ⭐ 0 | 🐛 2 | 🌐 C# | 📅 2026-03-26 <sup>`FOSS`</sup>
 * `WD` [RunDialog](https://github.com/Dekrate/RunDialog) ⭐ 0 | 🐛 0 | 🌐 C# | 📅 2026-05-02 <sup>`FOSS`</sup>
 * `WDM` [Simple Number Converter](https://github.com/B3W/SimpleNumberConverter) ⭐ 0 | 🐛 0 | 🌐 C# | 📅 2025-08-05 <sup>`FOSS`</sup>
-* `WD` [Winget Nudge](https://github.com/zachthedev/winget-nudge) ⭐ 0 | 🐛 10 | 🌐 C# | 📅 2026-11-29 <sup>`FOSS`</sup>
+* `WD` [Winget Nudge](https://github.com/zachthedev/winget-nudge) ⭐ 0 | 🐛 10 | 🌐 C# | 📅 2026-12-01 <sup>`FOSS`</sup>
+* `WDM` [WinLevers](https://github.com/dimitriostzr/winlevers) ⭐ 0 | 🐛 0 | 🌐 C# | 📅 2026-12-01 <sup>`FOSS`</sup>
 * `WDA` [Adsk Licensing Modifier](https://apps.microsoft.com/detail/9njhvt90glp5) <sup>`FOSS`</sup>
 * `WDM` [Apple Devices](https://apps.microsoft.com/detail/9np83lwlpz9k)
 * `WDM` [Auto Clicker](https://apps.microsoft.com/detail/9p9lh49wfjlp)
@@ -1644,7 +1644,7 @@ Last 80 apps that were recently added to list!
 * `WDM` [FluentWeather](https://github.com/Gabboxl/FluentWeather) ⭐ 341 | 🐛 27 | 🌐 C# | 📅 2026-11-22 <sup>`FOSS`</sup>
 * `WDM` [Skyline Weather](https://github.com/zxbmmmmmmmmm/SkylineWeather) ⭐ 174 | 🐛 18 | 🌐 C# | 📅 2026-08-30 <sup>`FOSS`</sup>
 * `WD` [Āēr Weather](https://github.com/mavlac/aer-weather) ⭐ 8 | 🐛 0 | 🌐 C# | 📅 2026-11-20 <sup>`FOSS`</sup>
-* `WD` [Anvil](https://github.com/jhammon88219/Anvil) ⭐ 3 | 🐛 0 | 🌐 C# | 📅 2026-11-30 <sup>`FOSS`</sup>
+* `WD` [Anvil](https://github.com/jhammon88219/Anvil) ⭐ 3 | 🐛 0 | 🌐 C# | 📅 2026-12-02 <sup>`FOSS`</sup>
 * `WD` [Weather Viewer](https://github.com/fanioz/winui-weather) ⭐ 0 | 🐛 0 | 🌐 C# | 📅 2026-01-05 <sup>`FOSS`</sup>
 * `WDM` [LightWeather](https://apps.microsoft.com/detail/9nblggh516s4)
 * `WDM` [Lively Weather](https://apps.microsoft.com/detail/9pp0mfqfvsc5)
@@ -1659,7 +1659,7 @@ Last 80 apps that were recently added to list!
 * `WDM` [Microsoft Paint](https://apps.microsoft.com/store/detail/paint/9PCFS5B6T72H)
 * `WDM` [Microsoft PC Manager](https://apps.microsoft.com/detail/9pm860492szd)
 * `WDM` [Microsoft Photos](https://apps.microsoft.com/store/detail/microsoft-photos/9WZDNCRFJBH4)
-* `WDM` [Microsoft PowerToys](https://github.com/microsoft/PowerToys) ⭐ 141,582 | 🐛 7,222 | 🌐 C | 📅 2026-11-30 <sup>`FOSS`</sup>
+* `WDM` [Microsoft PowerToys](https://github.com/microsoft/PowerToys) ⭐ 141,652 | 🐛 7,228 | 🌐 C | 📅 2026-12-02 <sup>`FOSS`</sup>
 * `WDM` [Phone Link](https://apps.microsoft.com/store/detail/phone-link/9NMPJ99VJBWV)
 * `WD` [PowerShell](https://apps.microsoft.com/store/detail/powershell/9MZ1SNWT0N5D) <sup>`FOSS`</sup>
 * `WD` [Quick Assist](https://apps.microsoft.com/store/detail/quick-assist/9P7BP5VNWKX5)
@@ -1683,11 +1683,11 @@ Last 80 apps that were recently added to list!
 * `WDM` [FoodDesire](https://github.com/haritha99ch/FoodDesire) ⭐ 28 | 🐛 0 | 🌐 C# | 📅 2024-03-16 <sup>`FOSS`</sup>
 * `WDM` [WDCable](https://github.com/jingcjie/WDCableWUI) ⭐ 20 | 🐛 0 | 🌐 C# | 📅 2026-06-23 <sup>`FOSS`</sup>
 * `WDM` [Al-Anvar](https://github.com/ghost1372/Al-Anvar) ⭐ 18 | 🐛 0 | 🌐 C# | 📅 2026-11-17 <sup>`FOSS`</sup>
-* `WD` [Dream Unreal Manager](https://github.com/TypeDreamMoon/DreamUnrealManager) ⭐ 5 | 🐛 0 | 🌐 C# | 📅 2026-08-29 <sup>`FOSS`</sup>
+* `WD` [Dream Unreal Manager](https://github.com/TypeDreamMoon/DreamUnrealManager) ⭐ 6 | 🐛 0 | 🌐 C# | 📅 2026-08-29 <sup>`FOSS`</sup>
 * `WD` [Library Management System](https://github.com/Diyari-Kurdi/Library-Management-System) ⚠️ Archived `📆` <sup>`FOSS`</sup> `❎`
 * `WD` [BattleAssistant](https://github.com/ArchieHill/BattleAssistant) ⭐ 4 | 🐛 0 | 🌐 C# | 📅 2023-08-31 <sup>`FOSS`</sup>
-* `WD` [MitamatchOperations](https://github.com/loliGothicK/MitamatchOperations) ⭐ 4 | 🐛 11 | 🌐 C# | 📅 2026-11-10 <sup>`FOSS`</sup>
-* `WDM` [MyTel-U Launcher](https://github.com/GID0317/MyTel-U_WinUI3) ⭐ 4 | 🐛 0 | 🌐 C# | 📅 2026-11-11 <sup>`FOSS`</sup>
+* `WD` [MitamatchOperations](https://github.com/loliGothicK/MitamatchOperations) ⭐ 4 | 🐛 11 | 🌐 C# | 📅 2026-12-02 <sup>`FOSS`</sup>
+* `WDM` [MyTel-U Launcher](https://github.com/GID0317/MyTel-U_WinUI3) ⭐ 4 | 🐛 0 | 🌐 C# | 📅 2026-12-01 <sup>`FOSS`</sup>
 * `WD` [RiskFlow](https://github.com/InstaZDLL/RiskFlow) ⭐ 4 | 🐛 0 | 🌐 C# | 📅 2026-05-31 <sup>`FOSS`</sup>
 * `WD` [Maze-Generator](https://github.com/atslughorn/Maze-Generator) ⭐ 3 | 🐛 0 | 🌐 C# | 📅 2024-07-17 <sup>`FOSS`</sup>
 * `WD` [DiscordFileMasterV2](https://github.com/Shailosingh/DiscordFileMasterV2) ⭐ 2 | 🐛 0 | 🌐 C# | 📅 2022-12-26 <sup>`FOSS`</sup>
@@ -1705,4 +1705,4 @@ Last 80 apps that were recently added to list!
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
